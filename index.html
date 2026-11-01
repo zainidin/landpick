@@ -809,13 +809,6 @@ html[dir=rtl] .chg-loc::before{content:"→"}
     <p class="disc foot-roi">* Расчёт сделан по сегодняшним ценам, без роста аренды и без роста стоимости земли. Реальный доход может быть и выше, и ниже: зависит от рынка.</p>
     <div class="more">
       <details class="acc"><summary>Смета стройки по статьям</summary><div class="rows num" id="build-t"></div><p class="note">Ставки взяты из расчёта консультанта по участку 1974 и пересчитаны на площадь выбранного участка. Точная смета готовится под проект.</p></details>
-      <details class="acc"><summary>Как платить за участок</summary>
-        <div class="opts">
-          <label class="opt"><input type="radio" name="plan" value="full"><div><b>Полная оплата</b><span>Скидка 3% при оплате в течение 30 дней</span></div></label>
-          <label class="opt"><input type="radio" name="plan" value="p12" checked><div><b>Рассрочка 12 месяцев</b><span>Первый взнос 30%, остаток равными частями</span></div></label>
-          <label class="opt"><input type="radio" name="plan" value="p24"><div><b>Рассрочка 24 месяца</b><span>Первый взнос 40%, остаток равными частями</span></div></label>
-        </div>
-        <div class="rows num" id="pay-t"></div><p class="note">Условия оплаты показаны для примера. Финальные условия фиксируются в договоре с застройщиком.</p></details>
       <details class="acc"><summary>Настроить цифры вручную</summary>
         <div class="inputs">
           <div class="field"><div class="top"><label for="cov">Сколько участка под склад</label><output id="cov-o"></output></div><input type="range" id="cov" min="40" max="80" step="1" value="71"><small>Обычно 70%, остальное двор и проезд</small></div>
@@ -932,9 +925,9 @@ const pct = n => nf1f.format(n)+'%';
 const nf1 = new Intl.NumberFormat('ru-RU',{maximumFractionDigits:1});
 const nf2 = new Intl.NumberFormat('ru-RU',{maximumFractionDigits:2});
 const money = aed => aed==null||isNaN(aed) ? L('Цена по запросу','Price on request') : st.cur==='AED' ? nf.format(aed)+' AED' : '$'+nf.format(aed/USD);
-/* Две цены (Омар 01.11): особая цена Al Rasikhoon при оплате за 3 месяца, AED за фут²; цена генплана - в рассрочку. */
+/* Особая цена Al Rasikhoon при оплате за 3 месяца, AED за фут² (Омар 01.11). Рассрочку на сайте не показываем. */
 const SPEC={qasimiya1:115,qasimiya2:105,qasimiya3:95};
-const TP={ru:['Особая цена','Цена в рассрочку'],en:['Special price','Instalment price'],ar:['سعر خاص','السعر بالتقسيط']}[document.documentElement.lang]||['Особая цена','Цена в рассрочку'];
+const TP={ru:['Особая цена'],en:['Special price'],ar:['سعر خاص']}[document.documentElement.lang]||['Особая цена'];
 const specP=(p,key=(typeof PRJ!=='undefined'&&PRJ?PRJ.key:''))=>{ const r=SPEC[key]; if(!r||!p.price||!p.area) return null;
   const s=Math.round(p.area*10.7639*r/1000)*1000; return s<p.price&&s>=p.price*.3?s:null; };
 const eff=p=>specP(p)||p.price;
@@ -1030,7 +1023,7 @@ function printOffer(p){
   const e=econ(p), ind=PRJ.kind==='ind', d=new Date().toLocaleDateString(LANG==='en'?'en-GB':'ru-RU');
   const rows=[[L('Локация','Location'),PRJ.name],[L('Участок','Plot'),p.id],[L('Площадь','Area'),area(p.area)],[L('Цена','Price'),money(eff(p))],[L('Цена за','Price per')+(st.unit==='m'?' м²':' sq ft'),perArea(eff(p),p.area).replace(/ (за|per) .*/,'')],[L('Назначение','Use'),(purpOf(p).length?purpOf(p):PRJ.purps).map(pl).join(', ')],[L('Электричество','Power'),L('200 кВА, больше за доплату','200 kVA, more for a fee')],[L('Право собственности','Ownership'),'Freehold']];
   if(ind) rows.push([L('Стройка склада под ключ','Turnkey warehouse'),'≈ '+money(e.b.total)],[L('Аренда в год','Rent per year'),'≈ '+money(e.income)],[L('Доходность в год*','Yearly return*'),pct(e.roi)],[L('Окупаемость','Payback'),years(e.payback)]);
-  $('printOffer').innerHTML=`<h1>${L('Предложение по участку','Plot offer')} ${p.id}</h1><div>${PRJ.name} · ${L('Шарджа, ОАЭ','Sharjah, UAE')} · ${d}</div><img src="ph_${PRJ.key}.jpg" alt=""><div class="pr">${money(eff(p))}</div>${specP(p)?`<div>${TP[0]}. ${TP[1]}: ${money(p.price)}</div>`:''}<table>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}</table>
+  $('printOffer').innerHTML=`<h1>${L('Предложение по участку','Plot offer')} ${p.id}</h1><div>${PRJ.name} · ${L('Шарджа, ОАЭ','Sharjah, UAE')} · ${d}</div><img src="ph_${PRJ.key}.jpg" alt=""><div class="pr">${money(eff(p))}</div>${specP(p)?`<div>${TP[0]}</div>`:''}<table>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}</table>
     <p class="dc">* ${L('Расчёт по сегодняшним ценам, без роста аренды и стоимости земли. Реальные цифры могут быть выше или ниже. Предложение не является офертой.','Based on today’s prices, without rent indexation or land value growth. Actual figures may be higher or lower. Not a binding offer.')}</p>
     <div class="ct"><b>${L('Контакты','Contacts')}</b><br>WhatsApp / ${L('телефон','phone')}: +971 55 872 2035<br>Telegram: t.me/investgcc</div>`;
   setTimeout(()=>window.print(),300);
@@ -1184,12 +1177,6 @@ function build(p){
   const constr=rows.reduce((s,r)=>s+r[1],0), gov=12500, cons=constr*.02;
   return {ground,mezz,bua,buaFt,rows,constr,gov,cons,total:constr+gov+cons};
 }
-function pay(p){
-  const plan=document.querySelector('input[name=plan]:checked').value;
-  if(plan==='full') return {total:p.price*.97,rows:[['Бронь при подписании','10%',p.price*.97*.1],['Остаток в течение 30 дней','90%',p.price*.97*.9]]};
-  const [down,n]=plan==='p12'?[.3,12]:[.4,24];
-  return {total:p.price,rows:[['Первый взнос',Math.round(down*100)+'%',p.price*down],[`Каждый месяц, ${n} платежей`,nf1.format((1-down)/n*100)+'% от цены',p.price*(1-down)/n]]};
-}
 function econ(p){ const b=build(p), invest=(p.price||0)+b.total, income=b.buaFt*v('rent')*v('occ')/100*(1-v('exp')/100); return {b,invest,income,roi:income/invest*100,payback:invest/income}; }
 const row=(l,val,sub,cls='')=>`<div class="row ${cls}"><span>${l}${sub?`<small>${sub}</small>`:''}</span><b>${val}</b></div>`;
 function fill(el){ el.style.setProperty('--p',((el.value-el.min)/(el.max-el.min)*100)+'%'); }
@@ -1205,7 +1192,7 @@ function render(){
   $('card').innerHTML=`
     <div class="chead ${p.sold?'sold':''}"><div class="row1"><span class="lab">Участок</span><span class="pill ${p.sold?'sold':''}"><i></i>${p.st===0?'Свободен':catLabel(p.st===1?'sold':p.cat)}</span></div><div class="pno num">${p.id}</div></div>
     <div class="cbody">
-    <div>${specP(p)?`<div class="pprice num">${money(specP(p))}</div><div class="psub num">${TP[0]} · ${perArea(specP(p),p.area)}</div><div class="pfull num">${TP[1]}: <b>${money(p.price)}</b></div>`:`<div class="pprice num">${money(p.price)}</div><div class="psub num">${perArea(p.price,p.area)}${st.cur==='AED'?' · $'+nf.format(p.price/USD):''}</div>`}</div>
+    <div>${specP(p)?`<div class="pprice num">${money(specP(p))}</div><div class="psub num">${TP[0]} · ${perArea(specP(p),p.area)}</div>`:`<div class="pprice num">${money(p.price)}</div><div class="psub num">${perArea(p.price,p.area)}${st.cur==='AED'?' · $'+nf.format(p.price/USD):''}</div>`}</div>
     <dl class="kv num"><dt>Площадь</dt><dd>${area(p.area)}</dd></dl>
     <div class="purps"><span>Можно строить</span><ul>${(purpOf(p).length?purpOf(p):PRJ.purps).map(k=>`<li>${pic(k)}${pl(k)}</li>`).join('')}</ul></div>
     <div class="feats">${FEATS}</div>
@@ -1221,14 +1208,11 @@ function render(){
   $('build-t').innerHTML=b.rows.map(r=>row(r[0],money(r[1]),r[2])).join('')+row('Госпошлины',money(b.gov))+row('Работа консультанта','≈ '+money(b.cons),'2% от стройки')+row('Стройка под ключ',money(b.total),'','total');
   $('rent-o').textContent=st.cur==='AED'?v('rent')+' AED':'$'+nf1.format(v('rent')/USD); $('occ-o').textContent=v('occ')+'% времени'; $('exp-o').textContent=v('exp')+'% дохода';
   $('rent-t').innerHTML=row('Площадь, которую сдаёте',area(b.bua),'склад и офис')+row('Аренда в год, если сдан всегда',money(b.buaFt*v('rent')))+row('Минус простой и расходы',money(b.buaFt*v('rent')-e.income))+row('Чистый доход в год',money(e.income),'','total')+row('Чистый доход в месяц',money(e.income/12));
-  const pp=pay(p);
-  $('pay-t').innerHTML=pp.rows.map(r=>row(r[0],money(r[2]),r[1])).join('')+row('Итого за участок',money(pp.total),'','total');
   $('l-plot').value=(st.cart.length?st.cart:[`${PRJ.name} ${p.id}`]).map(k=>{return k.replace(/ (\d+)$/,' № $1');}).join(', ')+(st.cart.length>1?` (${st.cart.length})`:'');
   document.querySelectorAll('input[type=range]').forEach(fill);
 }
 function pick(id){ st.sel=id; paint(); render(); try{history.replaceState(null,'','#'+PRJ.key+'-'+id)}catch(e){} }
 ['cov','mzp','rate','rent','occ','exp','mz'].forEach(id=>$(id).addEventListener('input',render));
-document.querySelectorAll('input[name=plan]').forEach(r=>r.addEventListener('change',render));
 /* переключатели вместо ползунков */
 document.querySelectorAll('[data-b]').forEach(b=>b.onclick=()=>{ $('mz').checked=b.dataset.b==='of'; render(); });
 document.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{ $('rent').value=b.dataset.r; render(); });
@@ -1238,7 +1222,7 @@ function renderRes(p){
   $('offerTitle').innerHTML=L(`Участок <em>${p.id}</em>: цена и оплата`,`Plot <em>${p.id}</em>: price and payment`);
   const D={rc:L('Жилой дом до трёх этажей с магазинами на первом этаже.','Up to three floors with shops on the ground floor.'),ri:L('Жилой дом до трёх этажей под сдачу квартир.','Up to three floors of apartments to rent out.'),th:L('Таунхаус до трёх этажей для своей семьи или под сдачу.','A townhouse of up to three floors for your family or to rent out.')};
   $('resInfo').innerHTML=`<div class="ri-main"><img class="ri-ph" src="ph_${PRJ.key}.jpg" alt=""><span class="k">${catLabel(p.cat)}</span><b class="num">${money(p.price)}</b><span class="s num">${area(p.area)}${p.price?' · '+perArea(p.price,p.area):''}</span><p>${D[p.cat]||''}</p></div>
-    <div class="ri-side"><div><span>${L('Первый взнос от','Down payment from')}</span><b class="num">${p.price?short(p.price*.3):'—'}</b></div><div><span>${L('Рассрочка','Instalments')}</span><b>${L('до 24 месяцев','up to 24 months')}</b></div><button class="btn cta" id="ri-lead">${L('Заявка на участок','Enquire about plot')} ${p.id}</button></div>`;
+    <div class="ri-side"><button class="btn cta" id="ri-lead">${L('Заявка на участок','Enquire about plot')} ${p.id}</button></div>`;
   $('ri-lead').onclick=()=>{go('#lead'); setTimeout(()=>$('l-name').focus({preventScroll:true}),900)};
 }
 const ARROW='<div class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></div>';
