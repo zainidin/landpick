@@ -305,7 +305,7 @@ body[data-kind="res"] .offer .lead{display:none}
 .pill.sold{background:var(--red)}
 .cbody{padding:20px 24px 24px;display:flex;flex-direction:column;gap:16px;flex:1}
 .pprice{font-weight:800;letter-spacing:-.02em;font-size:30px;line-height:1.1}
-.psub{color:var(--ink-2);font-size:14.5px;margin-top:4px}
+.psub{color:var(--ink-2);font-size:14.5px;margin-top:4px}.pfull{margin-top:8px;font-size:14.5px;color:var(--ink-2)}.pfull b{font-weight:700;color:inherit}
 .kv{display:grid;grid-template-columns:1fr auto;margin:0;font-size:15px}
 .kv dt,.kv dd{padding:10px 0;border-top:1px solid var(--line)}
 .kv dt{color:var(--ink-2)} .kv dd{margin:0;text-align:right;font-weight:700}
@@ -932,6 +932,12 @@ const pct = n => nf1f.format(n)+'%';
 const nf1 = new Intl.NumberFormat('en-US',{maximumFractionDigits:1});
 const nf2 = new Intl.NumberFormat('en-US',{maximumFractionDigits:2});
 const money = aed => aed==null||isNaN(aed) ? L('Цена по запросу','Price on request') : st.cur==='AED' ? nf.format(aed)+' AED' : '$'+nf.format(aed/USD);
+/* Две цены (Омар 01.11): особая цена Al Rasikhoon при оплате за 3 месяца, AED за фут²; цена генплана - в рассрочку. */
+const SPEC={qasimiya1:115,qasimiya2:105,qasimiya3:95};
+const TP={ru:['Особая цена','Цена в рассрочку'],en:['Special price','Instalment price'],ar:['سعر خاص','السعر بالتقسيط']}[document.documentElement.lang]||['Особая цена','Цена в рассрочку'];
+const specP=(p,key=(typeof PRJ!=='undefined'&&PRJ?PRJ.key:''))=>{ const r=SPEC[key]; if(!r||!p.price||!p.area) return null;
+  const s=Math.round(p.area*10.7639*r/1000)*1000; return s<p.price&&s>=p.price*.3?s:null; };
+const eff=p=>specP(p)||p.price;
 /* короткая запись больших сумм: 1,35 млн AED */
 const short = aed => { if(aed==null||isNaN(aed)) return L('по запросу','on request'); const x=st.cur==='AED'?aed:aed/USD, pre=st.cur==='AED'?'':'$', suf=st.cur==='AED'?' AED':'';
   if(x>=1e6) return pre+nf2.format(x/1e6)+'M'+suf; if(x>=1e3) return pre+nf.format(x/1e3)+'K'+suf; return pre+nf.format(x)+suf; };
@@ -1022,9 +1028,9 @@ function setAreaChips(){
 /* предложение в PDF: печать страницы с одним участком, «Сохранить как PDF» */
 function printOffer(p){
   const e=econ(p), ind=PRJ.kind==='ind', d=new Date().toLocaleDateString(LANG==='en'?'en-GB':'ru-RU');
-  const rows=[[L('Локация','Location'),PRJ.name],[L('Участок','Plot'),p.id],[L('Площадь','Area'),area(p.area)],[L('Цена','Price'),money(p.price)],[L('Цена за','Price per')+(st.unit==='m'?' м²':' sq ft'),perArea(p.price,p.area).replace(/ (за|per) .*/,'')],[L('Назначение','Use'),(purpOf(p).length?purpOf(p):PRJ.purps).map(pl).join(', ')],[L('Электричество','Power'),L('200 кВА, больше за доплату','200 kVA, more for a fee')],[L('Право собственности','Ownership'),'Freehold']];
+  const rows=[[L('Локация','Location'),PRJ.name],[L('Участок','Plot'),p.id],[L('Площадь','Area'),area(p.area)],[L('Цена','Price'),money(eff(p))],[L('Цена за','Price per')+(st.unit==='m'?' м²':' sq ft'),perArea(eff(p),p.area).replace(/ (за|per) .*/,'')],[L('Назначение','Use'),(purpOf(p).length?purpOf(p):PRJ.purps).map(pl).join(', ')],[L('Электричество','Power'),L('200 кВА, больше за доплату','200 kVA, more for a fee')],[L('Право собственности','Ownership'),'Freehold']];
   if(ind) rows.push([L('Стройка склада под ключ','Turnkey warehouse'),'≈ '+money(e.b.total)],[L('Аренда в год','Rent per year'),'≈ '+money(e.income)],[L('Доходность в год*','Yearly return*'),pct(e.roi)],[L('Окупаемость','Payback'),years(e.payback)]);
-  $('printOffer').innerHTML=`<h1>${L('Предложение по участку','Plot offer')} ${p.id}</h1><div>${PRJ.name} · ${L('Шарджа, ОАЭ','Sharjah, UAE')} · ${d}</div><img src="ph_${PRJ.key}.jpg" alt=""><div class="pr">${money(p.price)}</div><table>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}</table>
+  $('printOffer').innerHTML=`<h1>${L('Предложение по участку','Plot offer')} ${p.id}</h1><div>${PRJ.name} · ${L('Шарджа, ОАЭ','Sharjah, UAE')} · ${d}</div><img src="ph_${PRJ.key}.jpg" alt=""><div class="pr">${money(eff(p))}</div>${specP(p)?`<div>${TP[0]}. ${TP[1]}: ${money(p.price)}</div>`:''}<table>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}</table>
     <p class="dc">* ${L('Расчёт по сегодняшним ценам, без роста аренды и стоимости земли. Реальные цифры могут быть выше или ниже. Предложение не является офертой.','Based on today’s prices, without rent indexation or land value growth. Actual figures may be higher or lower. Not a binding offer.')}</p>
     <div class="ct"><b>${L('Контакты','Contacts')}</b><br>WhatsApp / ${L('телефон','phone')}: +971 55 872 2035<br>Telegram: t.me/investgcc</div>`;
   setTimeout(()=>window.print(),300);
@@ -1085,7 +1091,7 @@ function loadProject(key){
   const AR=FREE.filter(p=>p.area).map(p=>p.area).sort((a,b)=>a-b);
   AQraw=[0,0]; minA=AR[0]||0; maxA=AR[AR.length-1]||0; AQ=[AR[Math.floor(AR.length/3)]||0,AR[Math.floor(AR.length*2/3)]||0];
   const cnt={}; AR.forEach(a=>cnt[a]=(cnt[a]||0)+1); modeA=+Object.entries(cnt).sort((a,b)=>b[1]-a[1])[0]?.[0]||0;
-  minP=FREEP.length?Math.min(...FREEP.map(p=>p.price)):null;
+  minP=FREEP.length?Math.min(...FREEP.map(eff)):null;
   byArea=[...FREEP].filter(p=>p.area).sort((a,b)=>a.area-b.area); const cheapest=[...FREEP].sort((a,b)=>a.price-b.price)[0]; window.__CH=cheapest;
   const mid=FREEP.find(p=>p.area===modeA)||byArea[Math.floor(byArea.length/2)];
   TYPES=PRJ.kind==='ind'&&byArea.length>2?[[mid,'warehouse.jpg'],[byArea[0],'road.jpg'],[byArea[byArea.length-1],'aerial.jpg']]:[];
@@ -1109,10 +1115,10 @@ const ORDER=['qasimiya1','qasimiya2','qasimiya3','sajaaline','sajaamodel','sajaa
 /* 14.10d: фильтр цены, «Найдено N», выбор подходящего участка, подсказка */
 const pl3=(n,a,b,c)=>{const m=n%10,h=n%100; return m===1&&h!==11?a:m>=2&&m<=4&&(h<12||h>14)?b:c;};
 let PQ=null; st.price='all';
-const priceOk=p=>st.price==='all'||!PQ||(!!p.price&&(st.price==='a'?p.price<=PQ[0]:st.price==='b'?p.price>PQ[0]&&p.price<=PQ[1]:p.price>PQ[1]));
+const priceOk=p=>st.price==='all'||!PQ||(!!eff(p)&&(st.price==='a'?eff(p)<=PQ[0]:st.price==='b'?eff(p)>PQ[0]&&eff(p)<=PQ[1]:eff(p)>PQ[1]));
 const fitOk=p=>!p.sold&&areaOk(p)&&purpOk(p)&&priceOk(p);
 function setPriceChips(){
-  const v=FREEP.map(p=>p.price).sort((a,b)=>a-b), n=v.length, g=$('priceGrp'); st.price='all';
+  const v=FREEP.map(eff).sort((a,b)=>a-b), n=v.length, g=$('priceGrp'); st.price='all';
   document.querySelectorAll('[data-price]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.price==='all'));
   const step=v[n-1]>3e6?250000:50000, nice=x=>Math.round(x/step)*step;
   PQ=n>5?[nice(v[Math.floor(n/3)]),nice(v[Math.floor(n*2/3)])]:null;
@@ -1144,7 +1150,7 @@ const _loadProject=loadProject; loadProject=function(k){
   $('map').addEventListener('pointermove',e=>{ if(e.pointerType!=='mouse') return; const el=e.target.closest('[data-id]'); const p=el&&BY[el.dataset.id];
     if(!p){tip.hidden=true; return;}
     const r=box.getBoundingClientRect();
-    tip.className='ptip'+(p.sold?' sold':''); tip.innerHTML=`<b>№ ${p.id}</b>${p.area?' · '+area(p.area):''}<br><span>${p.price?money(p.price):''}</span> <i>${p.sold?L('Продан','Sold'):L('Свободен','Available')}</i>`;
+    tip.className='ptip'+(p.sold?' sold':''); tip.innerHTML=`<b>№ ${p.id}</b>${p.area?' · '+area(p.area):''}<br><span>${p.price?money(eff(p)):''}</span> <i>${p.sold?L('Продан','Sold'):L('Свободен','Available')}</i>`;
     tip.style.left=(e.clientX-r.left)+'px'; tip.style.top=(e.clientY-r.top)+'px'; tip.hidden=false; });
   $('map').addEventListener('pointerleave',()=>{tip.hidden=true});
   $('vp').addEventListener('scroll',()=>{tip.hidden=true},{passive:true});
@@ -1160,7 +1166,7 @@ const PIC_P={wh:'<path d="M3 21V9l9-5 9 5v12"/><path d="M7 21v-7h10v7M7 17h10"/>
  home:'<path d="M4 11l8-7 8 7v10H4z"/><path d="M10 21v-6h4v6"/>'};
 const pic=k=>PIC_P[k]?`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${PIC_P[k]}</svg>`:'';
 function renderProjects(){
-  const all=PROJECTS.map(pr=>{ const pl=pr.plots, fr=pl.filter(r=>r[3]===0), fp=fr.filter(r=>r[2]).map(r=>r[2]);
+  const all=PROJECTS.map(pr=>{ const pl=pr.plots, fr=pl.filter(r=>r[3]===0), fp=fr.filter(r=>r[2]).map(r=>specP({price:r[2],area:r[1]},pr.key)||r[2]);
     return {pr,free:fr.length,total:pl.length,min:fp.length?Math.min(...fp):null}; });
   $('prjGrid').innerHTML=all.map(({pr,free,total,min})=>`<button class="prj" data-prj="${pr.key}" aria-pressed="false"><span class="th"><img src="ph_${pr.key}.jpg" alt="" loading="lazy"><img class="mini" src="th2_${pr.key}.jpg" alt="" loading="lazy"></span><span class="kd ${pr.kind}">${KIND[pr.kind][LANG==='en'?1:0]}</span><b>${pr.name}</b><span class="ar">${pr.ar}</span><span class="pu">${(u=>u.slice(0,3).map(k=>`<i>${pic(k)}${pl(k)}</i>`).join('')+(u.length>3?`<i class="more">+${u.length-3}</i>`:''))([...new Set(pr.plots.filter(r=>r[3]===0).flatMap(r=>CATP[r[4]]||[]))])}</span><span class="meta num"><span><i style="background:#B8BEC5"></i>${L('Продано','Sold')} ${Math.round((total-free)/total*100)}%</span><span>${min?L('от ','from ')+short(min):L('цены по запросу','prices on request')}</span></span></button>`).join('');
   $('prjSel').innerHTML=PROJECTS.map(pr=>`<option value="${pr.key}">${pr.name}</option>`).join('');
@@ -1199,7 +1205,7 @@ function render(){
   $('card').innerHTML=`
     <div class="chead ${p.sold?'sold':''}"><div class="row1"><span class="lab">Plot</span><span class="pill ${p.sold?'sold':''}"><i></i>${p.st===0?'Available':catLabel(p.st===1?'sold':p.cat)}</span></div><div class="pno num">${p.id}</div></div>
     <div class="cbody">
-    <div><div class="pprice num">${money(p.price)}</div><div class="psub num">${perArea(p.price,p.area)}${st.cur==='AED'?' · $'+nf.format(p.price/USD):''}</div></div>
+    <div>${specP(p)?`<div class="pprice num">${money(specP(p))}</div><div class="psub num">${TP[0]} · ${perArea(specP(p),p.area)}</div><div class="pfull num">${TP[1]}: <b>${money(p.price)}</b></div>`:`<div class="pprice num">${money(p.price)}</div><div class="psub num">${perArea(p.price,p.area)}${st.cur==='AED'?' · $'+nf.format(p.price/USD):''}</div>`}</div>
     <dl class="kv num"><dt>Area</dt><dd>${area(p.area)}</dd></dl>
     <div class="purps"><span>You can build</span><ul>${(purpOf(p).length?purpOf(p):PRJ.purps).map(k=>`<li>${pic(k)}${pl(k)}</li>`).join('')}</ul></div>
     <div class="feats">${FEATS}</div>
