@@ -114,11 +114,8 @@ body[data-kind="res"] .offer .lead{display:none}
 .mini-btn{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:10px;font-weight:700;font-size:13.5px;cursor:pointer;color:var(--ink)}
 .mini-btn:hover{border-color:var(--green)}
 .mini-btn[disabled]{opacity:.4;cursor:not-allowed}
-#printOffer{display:none}.ofm{position:fixed;inset:0;z-index:120;background:rgba(10,20,14,.55);display:flex;align-items:center;justify-content:center;padding:16px}.ofm[hidden]{display:none}.ofm-box{background:#fff;border-radius:18px;max-width:520px;width:100%;max-height:92vh;overflow:auto;padding:24px 22px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.3)}.ofm-box h3{margin:0 28px 14px 0;font-size:20px}.ofm-x{position:absolute;top:10px;right:12px;border:0;background:none;font-size:28px;line-height:1;cursor:pointer;color:var(--ink)}.ofm-seg{display:flex;gap:8px;margin:0 0 14px}.ofm-seg button{flex:1;border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:11px 8px;font-weight:700;font-size:14px;cursor:pointer;color:var(--ink)}.ofm-seg button[aria-pressed=true]{border-color:var(--green);background:var(--green-soft);color:var(--green-ink)}.ofm-lab{font-size:12.5px;font-weight:700;opacity:.7;margin:12px 0 6px}.ofm-big{font-size:30px;font-weight:800;margin:6px 0 2px}.ofm-save{background:var(--green-soft);color:var(--green-ink);border-radius:10px;padding:9px 12px;font-size:13.5px;font-weight:700;margin:10px 0}.ofm-tab{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0 14px}.ofm-tab td{padding:6px 0;border-bottom:1px solid #e6e6e6}.ofm-tab td+td{text-align:right;font-weight:700}.ofm-box input[type=range]{width:100%;accent-color:var(--green)}.ofm-note{font-size:12px;opacity:.7;margin:4px 0 12px}
-@media print{body>*:not(#printOffer){display:none!important}#printOffer{display:block!important;font-family:var(--f);color:#111;padding:24px}
-#printOffer h1{font-size:28px;margin:0 0 4px}#printOffer .pr{font-size:34px;font-weight:800;margin:14px 0}
-#printOffer table{width:100%;border-collapse:collapse;font-size:14px}#printOffer td{padding:7px 0;border-bottom:1px solid #ddd}#printOffer td+td{text-align:right;font-weight:700}
-#printOffer .dc{color:#B0182A;font-size:12px;margin-top:14px}#printOffer .ct{margin-top:18px;font-size:14px}#printOffer img{width:100%;max-height:260px;object-fit:cover;border-radius:10px;margin:10px 0}}
+#printOffer{display:none}
+@page{size:A4;margin:0}@media print{html,body{background:#fff!important}body>*:not(#printOffer){display:none!important}#printOffer{display:block!important;font-family:var(--f);color:#17201B;background:#fff;width:794px;height:1123px;overflow:hidden;padding:36px 44px;position:relative;font-size:12px;line-height:1.42;-webkit-print-color-adjust:exact;print-color-adjust:exact}#printOffer *{box-sizing:border-box}#printOffer .k{font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;color:#5f6b64;font-weight:600}#printOffer h1{margin:3px 0 1px;font-size:32px;letter-spacing:-.02em;font-weight:800;line-height:1.05}#printOffer h3{font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;margin:0 0 6px;color:#1F5A3C;font-weight:700}#printOffer .sub{font-size:12.5px;color:#5f6b64}#printOffer .top{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #17201B;padding-bottom:11px;margin-bottom:12px}#printOffer .fill{position:relative;overflow:hidden;border-radius:8px}#printOffer .fill>img,#printOffer .fill>svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;max-height:none;border-radius:0}#printOffer .row2{display:grid;grid-template-columns:1.75fr 1fr;gap:12px;height:112px;margin-bottom:6px}#printOffer .map{border:1px solid #dde2de}#printOffer .po-leg{display:flex;gap:14px;justify-content:flex-end;font-size:9.5px;color:#5f6b64;margin-bottom:10px}#printOffer .po-leg i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px;vertical-align:-1px}#printOffer .facts{display:grid;grid-template-columns:1fr 1fr 1fr;border:1px solid #17201B;border-radius:8px;margin-bottom:12px}#printOffer .facts>div{padding:8px 12px;border-right:1px solid #dde2de;border-bottom:1px solid #dde2de}#printOffer .facts>div:nth-child(3n){border-right:0}#printOffer .facts>div:nth-child(n+4){border-bottom:0}#printOffer .facts b{display:block;font-size:12.5px;margin-top:1px;line-height:1.3}#printOffer .facts .s{font-size:10.5px;color:#5f6b64}#printOffer .cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:8px}#printOffer .box{border:1px solid #dde2de;border-radius:10px;padding:13px 16px}#printOffer .box.main{background:#F6F7F5;border-color:#cfd6d1}#printOffer .big{font-size:28px;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:3px 0 2px}#printOffer .ln{display:flex;justify-content:space-between;gap:10px;border-top:1px solid #dde2de;padding:4px 0;font-size:11.5px}#printOffer .ln span{color:#5f6b64}#printOffer .ln b{text-align:right}#printOffer .save{display:flex;justify-content:space-between;align-items:center;border-top:2px solid #17201B;padding:8px 2px 0;margin-bottom:8px}#printOffer .save b{color:#1F5A3C;font-size:15px}#printOffer .nt{font-size:10px;color:#5f6b64;margin-bottom:5px}#printOffer .warn{padding:7px 12px;border-left:3px solid #1F5A3C;background:#F6F7F5;font-size:11px;margin:7px 0 12px}#printOffer .cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}#printOffer ul{margin:0 0 9px;padding:0;list-style:none}#printOffer li{padding-left:14px;position:relative;margin-bottom:1.5px}#printOffer li:before{content:"";position:absolute;left:1px;top:.52em;width:5px;height:5px;border-radius:50%;background:#1F5A3C}#printOffer table{width:100%;border-collapse:collapse;font-size:12px}#printOffer td{padding:2.5px 0;border-bottom:1px solid #dde2de;text-align:left}#printOffer td+td{text-align:right;font-weight:600}#printOffer td:last-child{color:#5f6b64;font-weight:400;width:56px}#printOffer .foot{position:absolute;left:44px;right:44px;bottom:26px;border-top:1px solid #dde2de;padding-top:7px;font-size:9.5px;color:#5f6b64;line-height:1.45}}
 .phone{display:flex;gap:6px}.phone select{border:1.5px solid var(--line);border-radius:10px;background:#fff;padding:0 8px;font-size:15px;font-weight:600}.phone input{flex:1;min-width:0}
 .contacts{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
 .contacts a{background:#fff;color:var(--green-ink);text-decoration:none;font-weight:700;border-radius:999px;padding:10px 18px}
@@ -907,7 +904,7 @@ html[dir=rtl] .wa-top{direction:ltr}
   <a class="btn wa" href="https://wa.me/971558722035" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> واتساب ‎+971 55 872 2035</a>
   <a class="thx-tg" href="https://t.me/investgcc" target="_blank" rel="noopener">أو عبر تيليجرام ‎@investgcc</a>
 </div></div>
-<div class="ofm" id="ofm" hidden><div class="ofm-box" role="dialog" aria-modal="true" aria-labelledby="ofmT"><button class="ofm-x" id="ofmX" type="button" aria-label="Close">&times;</button><h3 id="ofmT"></h3><div id="ofmBody"></div><button class="btn green" id="ofmGo" type="button"></button></div></div><div id="printOffer"></div>
+<div id="printOffer"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
@@ -1030,10 +1027,10 @@ function setAreaChips(){
   document.querySelector('[data-area="l"]').textContent=L('от ','')+fa(b)+u+L('',' +');
   chipUnit=st.unit;
 }
-/* Оффер на землю (Al Rasikhoon, условия от 09.12.2026): cash или рассрочка, без стройки и аренды. Комиссия брокеров в оффер не попадает. */
+/* Оффер на землю (Al Rasikhoon, условия от 09.12.2026): одна страница A4, цена сразу и в рассрочку, без стройки и аренды. Комиссия брокеров в оффер не попадает. */
 const LG=document.documentElement.lang;
 const T3=(ru,en,ar)=>LG==='ar'?ar:LG==='en'?en:ru;
-const FTSQ=10.7639, rnd=x=>Math.round(x/1000)*1000;
+const rnd=x=>Math.round(x/1000)*1000, fa=n=>nf.format(Math.round(n));
 const BULK={basatin:[.35,.38],bataeh:[.15,.25]};
 const PLANS={
   arqoub:[{m:30,down:0,d:.05},{m:18,down:.25,d:.075}],
@@ -1045,79 +1042,79 @@ const PLANS={
 };
 const CASHD={sajaamodel:.15,sajaar4:.15,sajaaline:0};
 function offerTerms(p,bulk){
-  const k=PRJ.key, base=p.price, ft=p.area*FTSQ;
-  if(!base||!p.area) return null;
+  const k=PRJ.key, base=p.price, ft=p.area*FT;
+  if(!base) return null;
   if(SPEC[k]){
-    const r=SPEC[k], cash=rnd(ft*r);
-    return {base,cash,cashD:1-cash/base,cashNote:T3('оплата в течение 3 месяцев','payment within 3 months','الدفع خلال 3 أشهر'),
-      plans:[{minM:4,m:36,down:.2,price:n=>rnd(ft*(r+n-3)),note:T3('+1 AED за фут² в месяц с 4-го месяца','+1 AED per sq ft for every month from the 4th','+1 درهم لكل قدم² شهرياً من الشهر الرابع')}]};
+    if(!p.area) return null;
+    const r=SPEC[k];
+    return {base,cash:rnd(ft*r),cashNote:T3('в течение 3 месяцев','within 3 months','خلال 3 أشهر'),
+      plans:[{m:36,down:.2,price:rnd(ft*(r+33))}],shorter:true};
   }
   let cd;
   if(k==='arqoub') cd=p.cat==='ind'||p.cat==='comoff'?.10:.15;
   else if(BULK[k]) cd=BULK[k][bulk?1:0];
   else cd=CASHD[k]??0;
   const pl=(k==='arqoub'&&p.cat==='comoff')?[{m:18,down:.20,d:.05}]:PLANS[k]||[];
-  return {base,cash:rnd(base*(1-cd)),cashD:cd,cashNote:'',plans:pl.map(x=>({minM:1,m:x.m,down:x.down,price:()=>rnd(base*(1-x.d)),disc:x.d,note:k==='sajaaline'?T3('аренда идёт с даты первого взноса (при завершении сделки)','rent return starts from the down payment date (subject to deal completion)','العائد الإيجاري يبدأ من تاريخ الدفعة الأولى (بشرط إتمام الصفقة)'):''}))};
+  return {base,cash:rnd(base*(1-cd)),cashNote:'',plans:pl.map(x=>({m:x.m,down:x.down,price:rnd(base*(1-x.d))})),bulk:BULK[k]?BULK[k]:null,bulkOn:bulk};
 }
-const OF={p:null,mode:'cash',pi:0,m:0,bulk:false};
-function offerCalc(){
-  const t=offerTerms(OF.p,OF.bulk); if(!t) return null;
-  const pl=t.plans[OF.pi]||t.plans[0], months=Math.min(Math.max(OF.m||pl?.m||0,pl?.minM||1),pl?.m||1);
-  const lp=t.plans.length?t.plans.reduce((a,x)=>x.m>a.m?x:a,t.plans[0]):null, ref=lp?lp.price(lp.m):null;
-  const out={t,pl,months,ref,lp};
-  if(OF.mode==='inst'&&pl){ out.price=pl.price(months); out.down=Math.round(out.price*pl.down); out.monthly=Math.round((out.price-out.down)/months); }
-  else out.price=t.cash;
-  return out;
-}
-function openOffer(p){
-  OF.p=p; OF.mode='cash'; OF.pi=0; OF.m=0; OF.bulk=(st.cart.length>=10);
-  OF.opener=document.activeElement; $('ofm').hidden=false; paintOffer(); $('ofmX').focus();
-}
-function instDyn(c){ const p=OF.p, pl=c.pl; return `<div class="ofm-big num">${money(c.price)}</div><div class="psub num">${perArea(c.price,p.area)}</div>
-    <table class="ofm-tab"><tr><td>${T3('Первый взнос','Down payment','الدفعة الأولى')} (${Math.round(pl.down*100)}%)</td><td class="num">${money(c.down)}</td></tr><tr><td>${T3('Ежемесячно','Monthly','شهرياً')} × ${c.months}</td><td class="num">${money(c.monthly)}</td></tr></table>`; }
-function closeOffer(){ $('ofm').hidden=true; if(OF.opener&&OF.opener.focus) OF.opener.focus(); }
-function paintOffer(){
-  const p=OF.p, c=offerCalc(), b=$('ofmBody'), go=$('ofmGo');
-  $('ofmT').textContent=T3('Оффер на участок ','Offer for plot ','عرض القطعة ')+p.id+' · '+PRJ.name;
-  go.textContent=T3('Скачать оффер','Download offer','تحميل العرض');
-  if(!c||p.sold){ b.innerHTML=`<p>${p.sold?T3('Участок продан.','This plot is sold.','القطعة مباعة.'):T3('Цена по запросу, оффер сформируем по заявке.','Price on request. Send an enquiry and we will prepare the offer.','السعر عند الطلب.')}</p>`; go.disabled=true; return; }
-  go.disabled=false;
-  const {t,pl,months}=c, hasInst=t.plans.length>0;
-  let h=`<div class="ofm-seg"><button type="button" data-om="cash" aria-pressed="${OF.mode==='cash'}">${T3('Полная оплата','Full cash','دفع كامل')}</button>${hasInst?`<button type="button" data-om="inst" aria-pressed="${OF.mode==='inst'}">${T3('Рассрочка','Installment','تقسيط')}</button>`:''}</div>`;
-  if(BULK[PRJ.key]) h+=`<div class="ofm-lab">${T3('Количество участков','Number of plots','عدد القطع')}</div><div class="ofm-seg"><button type="button" data-ob="0" aria-pressed="${!OF.bulk}">1–9</button><button type="button" data-ob="1" aria-pressed="${OF.bulk}">10+</button></div>`;
-  if(OF.mode==='cash'){
-    h+=`<div class="ofm-lab">${T3('Цена при полной оплате','Full cash price','سعر الدفع الكامل')}</div><div class="ofm-big num">${money(t.cash)}</div><div class="psub num">${perArea(t.cash,p.area)}</div>`;
-    if(t.cashNote) h+=`<div class="ofm-note">${t.cashNote}</div>`;
-    if(c.ref&&c.ref>t.cash){ const lp=c.lp; h+=`<div class="ofm-save">${T3(`Экономия ${nf1.format((1-t.cash/c.ref)*100)}% (${money(c.ref-t.cash)}) против рассрочки на ${lp.m} мес.`,`You save ${nf1.format((1-t.cash/c.ref)*100)}% (${money(c.ref-t.cash)}) vs the ${lp.m}-month installment`,`وفّر ${nf1.format((1-t.cash/c.ref)*100)}% (${money(c.ref-t.cash)}) مقارنة بالتقسيط لمدة ${lp.m} شهراً`)}</div>`; }
-  }else{
-    if(t.plans.length>1) h+=`<div class="ofm-lab">${T3('Условия','Plan','الخطة')}</div><div class="ofm-seg" style="flex-wrap:wrap">${t.plans.map((x,i)=>`<button type="button" data-op="${i}" aria-pressed="${i===OF.pi}">${x.m} ${T3('мес.','mo','شهر')} · ${Math.round(x.down*100)}% ${T3('взнос','down','دفعة أولى')}</button>`).join('')}</div>`;
-    if(pl.minM<pl.m) h+=`<div class="ofm-lab">${T3('Срок','Term','المدة')}: <b id="ofmTerm">${months} ${T3('мес.','months','شهر')}</b></div><input type="range" id="ofmM" min="${pl.minM}" max="${pl.m}" value="${months}">`;
-    else h+=`<div class="ofm-lab">${T3('Срок','Term','المدة')}: <b>${months} ${T3('мес.','months','شهر')}</b></div>`;
-    h+=`<div id="ofmDyn">${instDyn(c)}</div>`;
-    if(pl.note) h+=`<div class="ofm-note">${pl.note}</div>`;
+/* мини-карта: выбранный участок зелёный, проданные красные, свободные светло-зелёные */
+function offerMap(p){
+  const poly=PRJ.shape!=='rect', bb=q=>{ if(!poly) return {x:q.x,y:q.y,w:q.w,h:q.h};
+    const pts=String(q.poly).trim().split(/\s+/).map(s=>s.split(',').map(Number)), xs=pts.map(s=>s[0]), ys=pts.map(s=>s[1]);
+    return {x:Math.min(...xs),y:Math.min(...ys),w:Math.max(...xs)-Math.min(...xs),h:Math.max(...ys)-Math.min(...ys)}; };
+  const sb=bb(p), W=Math.max(sb.w,sb.h*.8)*10, H=W/2.1, ox=p.cx-W/2, oy=p.cy-H/2;
+  let s=`<svg class="map" viewBox="${ox} ${oy} ${W} ${H}" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice"><rect x="${ox}" y="${oy}" width="${W}" height="${H}" fill="#F3F4F2"/>`;
+  const shape=(q,a)=>poly?`<polygon points="${q.poly}" ${a}/>`:`<rect x="${q.x}" y="${q.y}" width="${q.w}" height="${q.h}" rx=".6" ${a}/>`;
+  const fs=Math.min(sb.w*.26,sb.h*.34,3.4);
+  for(const q of PLOTS){
+    if(q.id===p.id||Math.abs(q.cx-p.cx)>W/2+20||Math.abs(q.cy-p.cy)>H/2+20) continue;
+    if(q.sold) s+=shape(q,'fill="#F1CACA"')+`<text x="${q.cx}" y="${q.cy+fs*.35}" font-size="${fs}" text-anchor="middle" fill="#A03A3A" font-family="Onest,Arial" font-weight="600">${T3('ПРОДАН','SOLD','مباعة')}</text>`;
+    else s+=shape(q,'fill="#DDEFE3" stroke="#B5D6C0" stroke-width=".3"');
   }
-  b.innerHTML=h;
+  s+=shape(p,'fill="#1F5A3C" stroke="#1F5A3C" stroke-width=".5"')+`<text x="${p.cx}" y="${p.cy+fs*.35}" font-size="${fs*1.15}" text-anchor="middle" fill="#fff" font-family="Onest,Arial" font-weight="800">${p.id}</text></svg>`;
+  return s;
 }
-document.addEventListener('click',e=>{
-  if(e.target.closest('#ofmX')||e.target.id==='ofm'){ closeOffer(); return; }
-  const m=e.target.closest('[data-om]'), bb=e.target.closest('[data-ob]'), op=e.target.closest('[data-op]');
-  if(m){ OF.mode=m.dataset.om; paintOffer(); } else if(bb){ OF.bulk=bb.dataset.ob==='1'; paintOffer(); } else if(op){ OF.pi=+op.dataset.op; OF.m=0; paintOffer(); }
-});
-document.addEventListener('input',e=>{ if(e.target.id==='ofmM'){ OF.m=+e.target.value; const c=offerCalc(); $('ofmTerm').textContent=c.months+' '+T3('мес.','months','شهر'); $('ofmDyn').innerHTML=instDyn(c); } });
-document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&!$('ofm').hidden) closeOffer(); });
-$('ofmGo').onclick=()=>{ const c=offerCalc(); if(c){ $('ofm').hidden=true; printOffer(OF.p,c); } };
-/* предложение в PDF: печать страницы с одним участком, «Сохранить как PDF» */
-function printOffer(p,c){
-  const t=c.t, d=new Date().toLocaleDateString(LG==='ar'?'ar-AE':LG==='en'?'en-GB':'ru-RU'), inst=OF.mode==='inst';
-  const per=perArea(c.price,p.area).replace(/ (за|per|للمتر²|للقدم²)$/,'').replace(/ (за|per) .*/,'');
-  const rows=[[T3('Локация','Location','الموقع'),PRJ.name],[T3('Участок','Plot','القطعة'),p.id],[T3('Площадь','Area','المساحة'),area(p.area)],[T3('Цена по генплану','Master plan price','سعر المخطط العام'),money(t.base)]];
-  if(inst){ rows.push([T3('Оплата','Payment','الدفع'),T3('Рассрочка, ','Installment, ','تقسيط، ')+c.months+T3(' мес.',' months',' شهر')],[T3('Цена в рассрочку','Installment price','سعر التقسيط'),money(c.price)],[T3('Первый взнос','Down payment','الدفعة الأولى')+' ('+Math.round(c.pl.down*100)+'%)',money(c.down)],[T3('Ежемесячный платёж','Monthly payment','الدفعة الشهرية')+' × '+c.months,money(c.monthly)]); }
-  else { rows.push([T3('Оплата','Payment','الدفع'),T3('Полная оплата','Full cash','دفع كامل')+(t.cashNote?' ('+t.cashNote+')':'')],[T3('Цена при полной оплате','Full cash price','سعر الدفع الكامل'),money(c.price)]); if(c.ref&&c.ref>t.cash) rows.push([T3('Экономия против рассрочки','Saving vs longest installment','التوفير مقابل التقسيط'),nf1.format((1-t.cash/c.ref)*100)+'% ('+money(c.ref-t.cash)+')']); }
-  rows.push([T3('Цена за','Price per','السعر لكل')+(st.unit==='m'?T3(' м²',' m²',' م²'):T3(' фут²',' sq ft',' قدم²')),per],[T3('Назначение','Use','الاستخدام'),(purpOf(p).length?purpOf(p):PRJ.purps).map(pl).join(', ')],[T3('Электричество','Power','الكهرباء'),T3('200 кВА, больше за доплату','200 kVA, more for a fee','200 كيلوفولت أمبير، والمزيد برسوم إضافية')],[T3('Право собственности','Ownership','الملكية'),T3('Freehold','Freehold','تملّك حر')]);
-  $('printOffer').innerHTML=`<h1>${T3('Предложение по участку','Plot offer','عرض القطعة')} ${p.id}</h1><div>${PRJ.name} · ${T3('Шарджа, ОАЭ','Sharjah, UAE','الشارقة، الإمارات')} · ${d}</div><img src="ph_${PRJ.key}.jpg" alt=""><div class="pr">${money(c.price)}</div><table>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}</table>
-    <p class="dc">${T3('Предложение действует на дату формирования, зависит от наличия участка и подтверждается при заключении сделки. Не является публичной офертой.','This offer is valid on the date shown, subject to availability and confirmed on signing. It is not a binding public offer.','العرض ساري بتاريخ إصداره، ويخضع لتوفر القطعة ويُؤكَّد عند توقيع الصفقة. وليس عرضاً ملزماً.')}${c.pl&&c.pl.note&&inst&&PRJ.key==='sajaaline'?' '+c.pl.note+'.':''}</p>
-    <div class="ct"><b>${T3('Контакты','Contacts','التواصل')}</b><br>WhatsApp / ${T3('телефон','phone','الهاتف')}: +971 55 872 2035<br>Telegram: t.me/investgcc</div>`;
-  setTimeout(()=>window.print(),300);
+function printOffer(p){
+  const k=PRJ.key, ft=p.area*FT, t=p.sold?null:offerTerms(p,st.cart.length>=10), AED='AED';
+  const d=new Date().toLocaleDateString(LG==='ar'?'ar-AE':LG==='en'?'en-GB':'ru-RU',{day:'2-digit',month:'long',year:'numeric'});
+  const sk=LG_SRC[k]||'qasimiya', D=LG_DIST[sk], km=T3(' км',' km',' كم'), mn=T3(' мин',' min',' دقيقة');
+  const dist=['shj_airport','dwc','khalid','jebelali','khorfakkan','downtown'].map(x=>{const n=LG_DST.find(r=>r[0]===x)[4], v=D[x]; return `<tr><td>${n}</td><td>${v[0]}${km}</td><td>${v[1]}${mn}</td></tr>`;}).join('');
+  const ln=(a,b)=>`<div class="ln"><span>${a}</span><b>${b}</b></div>`;
+  let cmp, extra='';
+  if(!t){
+    cmp=`<div class="cmp"><div class="box main"><div class="k">${T3('Цена','Price','السعر')}</div><div class="big">${p.sold?T3('Участок продан','This plot is sold','القطعة مباعة'):T3('Цена по запросу','Price on request','السعر عند الطلب')}</div></div></div>`;
+  }else{
+    const lp=t.plans.length?t.plans.reduce((a,x)=>x.m>a.m?x:a,t.plans[0]):null, save=lp?lp.price-t.cash:0;
+    const cashBox=`<div class="box main"><div class="k">${T3('Цена при оплате сразу','Full cash price','سعر الدفع الكامل')}</div><div class="big">${fa(t.cash)} ${AED}</div>${ft?ln(T3('За фут²','Per sq ft','للقدم²'),fa(t.cash/ft)+' '+AED):''}${ln(T3('В долларах','In US dollars','بالدولار'),'≈ USD '+fa(t.cash/USD))}${t.cashNote?ln(T3('Оплата','Payment','الدفع'),t.cashNote):''}</div>`;
+    let instBox='';
+    if(lp){
+      const dn=Math.round(lp.price*lp.down), mo=Math.round((lp.price-dn)/lp.m), tt=lp.m===36?T3('Цена в рассрочку на 3 года','3-year installment price','سعر التقسيط لمدة 3 سنوات'):T3(`Цена в рассрочку на ${lp.m} мес.`,`${lp.m}-month installment price`,`سعر التقسيط لمدة ${lp.m} شهراً`);
+      instBox=`<div class="box"><div class="k">${tt}</div><div class="big">${fa(lp.price)} ${AED}</div>${ft?ln(T3('За фут²','Per sq ft','للقدم²'),fa(lp.price/ft)+' '+AED):''}${ln(T3('Первый взнос','Down payment','الدفعة الأولى')+' ('+Math.round(lp.down*100)+'%)',lp.down?fa(dn)+' '+AED:T3('нет','none','لا يوجد'))}${ln(T3('Далее в месяц','Then monthly','ثم شهرياً')+' × '+lp.m,fa(mo)+' '+AED)}</div>`;
+    }
+    cmp=`<div class="cmp">${cashBox}${instBox}</div>`+(save>0?`<div class="save"><span>${T3('Оплата сразу экономит','Full cash saves you','الدفع الكامل يوفر لك')}</span><b>${fa(save)} ${AED} (${nf1f.format(save/lp.price*100)}%)</b></div>`:'');
+    if(t.shorter) extra+=`<div class="nt">${T3('Доступна рассрочка и короче, от 4 месяцев: каждый месяц меньше снижает цену на 1 AED за фут².','Shorter installments are available from 4 months: each month less takes 1 AED per sq ft off the price.','تتوفر فترات تقسيط أقصر من 4 أشهر: كل شهر أقل يخفض السعر 1 درهم للقدم².')}</div>`;
+    t.plans.filter(x=>x!==lp).forEach(x=>{ extra+=`<div class="nt">${T3(`Также доступно: ${x.m} мес., взнос ${Math.round(x.down*100)}%, цена ${fa(x.price)} ${AED}.`,`Also available: ${x.m} months, ${Math.round(x.down*100)}% down, price ${fa(x.price)} ${AED}.`,`متاح أيضاً: ${x.m} شهراً، دفعة أولى ${Math.round(x.down*100)}%، السعر ${fa(x.price)} ${AED}.`)}</div>`; });
+    if(t.bulk){ const o=t.bulk[t.bulkOn?0:1]; extra+=`<div class="nt">${t.bulkOn?T3(`Для 1-9 участков цена при оплате сразу на ${Math.round(o*100)}% ниже цены генплана.`,`For 1-9 plots the full cash price is ${Math.round(o*100)}% below the master plan price.`,`عند شراء 1-9 قطع، سعر الدفع الكامل أقل بنسبة ${Math.round(o*100)}% من سعر المخطط العام.`):T3(`При покупке от 10 участков цена при оплате сразу на ${Math.round(o*100)}% ниже цены генплана.`,`For 10+ plots the full cash price is ${Math.round(o*100)}% below the master plan price.`,`عند شراء 10 قطع أو أكثر، سعر الدفع الكامل أقل بنسبة ${Math.round(o*100)}% من سعر المخطط العام.`)}</div>`; }
+    if(k==='sajaaline') extra+=`<div class="nt">${T3('Арендный доход идёт с даты первого взноса (при завершении сделки).','Rent return starts from the down payment date (subject to deal completion).','العائد الإيجاري يبدأ من تاريخ الدفعة الأولى (بشرط إتمام الصفقة).')}</div>`;
+    if(lp) extra+=`<div class="warn"><b>${T3('Важно:','Important:','هام:')}</b> ${T3('при рассрочке строительство можно начать только после последнего платежа.','with an installment plan, construction can start only after the final installment is paid.','عند التقسيط، لا يمكن البدء بالبناء إلا بعد سداد القسط الأخير.')}</div>`;
+  }
+  const uses=(purpOf(p).length?purpOf(p):PRJ.purps).map(pl).join(', ');
+  const li=a=>a.map(x=>`<li>${x}</li>`).join('');
+  $('printOffer').innerHTML=`<div class="top"><div><div class="k">${T3('Коммерческое предложение','Sales offer','عرض بيع')}</div><h1>${T3('Участок','Plot','القطعة')} ${p.id}</h1><div class="sub">${PRJ.name} · ${T3('Шарджа, ОАЭ','Sharjah, UAE','الشارقة، الإمارات')}</div></div><div style="text-align:right"><div class="k">${T3('Дата предложения','Offer date','تاريخ العرض')}</div><div style="font-size:12.5px;font-weight:600">${d}</div></div></div>
+  <div class="row2"><div class="fill"><img src="ph_${k}.jpg" alt=""></div><div class="fill">${offerMap(p)}</div></div>
+  <div class="po-leg"><span><i style="background:#1F5A3C"></i>${T3('Этот участок','This plot','هذه القطعة')}</span><span><i style="background:#F1CACA"></i>${T3('Продан','Sold','مباعة')}</span><span><i style="background:#DDEFE3;border:1px solid #B5D6C0"></i>${T3('Свободен','Available','متاحة')}</span></div>
+  <div class="facts"><div><span class="k">${T3('Площадь','Area','المساحة')}</span>${p.area?`<b>${fa(ft)} ${T3('фут²','sq ft','قدم²')}</b><span class="s">${fa(p.area)} ${T3('м²','m²','م²')}</span>`:'<b>—</b>'}</div>
+  <div><span class="k">${T3('Цена по генплану','Master plan price','سعر المخطط العام')}</span><b>${p.price?fa(p.price)+' '+AED:'—'}</b></div>
+  <div><span class="k">${T3('Право собственности','Ownership','الملكية')}</span><b>Freehold</b><span class="s">${T3('для всех национальностей','All nationalities','لجميع الجنسيات')}</span></div>
+  <div style="grid-column:span 3;border-right:0"><span class="k">${T3('Расположение','Location','الموقع')}</span><b>${(LOC[k]||[PRJ.name,''])[1]||LOC[k][0]}</b></div>
+  <div style="grid-column:span 3;border-right:0"><span class="k">${T3('Назначение','Permitted use','الاستخدام')}</span><b>${uses}</b></div></div>
+  ${cmp}${extra}
+  <div class="cols"><div><h3>${T3('Условия цены','Price terms','شروط السعر')}</h3><ul>${li([T3('Никаких доплат сверх цены в предложении','No additional payments on top of the offer price','لا توجد أي مدفوعات إضافية فوق السعر في العرض'),T3('Земельный налог оплачивает мастер-девелопер','Land tax is paid by the master developer','ضريبة الأرض يدفعها المطوّر الرئيسي'),T3('Комиссии для покупателя нет, в том числе при покупке через брокера','No commission for the buyer, including purchases through a broker','لا عمولة على المشتري، بما في ذلك الشراء عبر وسيط')])}</ul>
+  <h3>${T3('Преимущества','Benefits','المزايا')}</h3><ul>${li([T3('Нет service charge','No service charge','لا توجد رسوم خدمات'),T3('Freehold, для всех национальностей','Freehold, open to all nationalities','تملّك حر لجميع الجنسيات'),T3('Право собственности переходит после полной оплаты и регистрации','Ownership transfers on full payment and registration','تنتقل الملكية بعد السداد الكامل والتسجيل'),'<b>'+T3('Электричество','Power','الكهرباء')+':</b> '+T3('200 кВА, подстанция в блоке, больше за доплату','200 kVA, substation in the block; more for a fee','200 كيلوفولت أمبير، محطة فرعية في المجمع؛ والمزيد برسوم'),'<b>'+T3('Вода','Water','المياه')+':</b> Etihad WE','<b>'+T3('Газ','Gas','الغاز')+':</b> '+T3('подведён к локации','connected to the location','متصل بالموقع'),'<b>'+T3('Внутренние дороги','Internal roads','الطرق الداخلية')+':</b> '+T3('шириной 21-24 м','21–24 m wide','بعرض 21–24 م')])}</ul></div>
+  <div><h3>${T3('Расстояние от участка','Distance from the plot','المسافة من القطعة')}</h3><table>${dist}</table></div></div>
+  <div class="foot">${T3('Предварительное предложение. Окончательные условия и документы подтверждаются при бронировании. Цены и наличие могут измениться без уведомления. Предложение действует ограниченное время. Все суммы в AED. Расстояния приблизительные, по дорогам.','Preliminary offer. Final terms and documents are confirmed on reservation. Prices and availability may change without notice. Valid for a limited period. All amounts in AED. Distances are approximate, by road.','عرض أولي. تُؤكَّد الشروط النهائية والمستندات عند الحجز. قد تتغير الأسعار والتوفر دون إشعار. العرض ساري لفترة محدودة. جميع المبالغ بالدرهم الإماراتي. المسافات تقريبية بالطرق.')}</div>`;
+  const im=$('printOffer').querySelector('img');
+  (im&&im.decode?im.decode():Promise.resolve()).catch(()=>{}).then(()=>setTimeout(()=>window.print(),150));
 }
 
 /* карта логистики: расстояния и время по дороге (OSRM, 13.10.2026) от выбранной локации */
@@ -1290,7 +1287,7 @@ function render(){
     <div class="actions"><div class="two"><button class="mini-btn" id="add-plot" ${p.sold?'disabled':''}>${st.cart.includes(PRJ.name+' '+p.id)?'✓ أُضيفت':'+ أضف إلى الطلب'}</button><button class="mini-btn" id="pdf-plot">تحميل العرض</button></div><button class="btn green" id="go-build" ${p.sold?'disabled':''}>${PRJ.kind==='ind'?'احسب العائد':L('Цена и оплата участка','السعر وطريقة الدفع')}</button><button class="btn cta" id="go-lead" ${p.sold?'disabled':''}>اطلب هذه القطعة</button></div></div>`;
   $('go-build').onclick=()=>{document.body.classList.add('show-calc'); go('#offer');};
   $('add-plot').onclick=()=>{ const k=PRJ.name+' '+p.id; st.cart=st.cart.includes(k)?st.cart.filter(x=>x!==k):[...st.cart,k]; render(); };
-  $('pdf-plot').onclick=()=>openOffer(p);
+  $('pdf-plot').onclick=()=>printOffer(p);
   $('go-lead').onclick=()=>{go('#lead'); setTimeout(()=>$('l-name').focus({preventScroll:true}),900)};
   $('offerTitle').innerHTML=`Plot <em>${p.id}</em> returns`;
   renderStory(p,e); renderRes(p);
