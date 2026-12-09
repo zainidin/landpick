@@ -1192,7 +1192,7 @@ function loadProject(key){
   drawMap(); showLoc();
   const s=(FREEP.find(p=>p.area===modeA)||FREEP[0]||PLOTS[0]);
   const fit=vp.clientWidth/(vp.clientHeight*VB.w/VB.h); const z=Math.max(1,fit)*(PRJ.kind==='res'||PLOTS.length>500?2.4:1); setZoom(z,false);
-  pick(s.id,true); renderIntro(); requestAnimationFrame(()=>centerOn(BY[s.id],false));
+  st.sel=null; paint(); render(); renderIntro(); requestAnimationFrame(()=>centerOn(BY[s.id],false));
 }
 const ORDER=['qasimiya1','qasimiya2','qasimiya3','sajaaline','sajaamodel','sajaar4','arqoub','basatin','bataeh']; PROJECTS.sort((a,b)=>ORDER.indexOf(a.key)-ORDER.indexOf(b.key));
 
@@ -1411,7 +1411,7 @@ new MutationObserver(()=>enhance()).observe(document.body,{childList:true,subtre
 
 /* старт */
 const hm=location.hash.match(/^#([a-z0-9]+)-(\d+)$/);
-renderProjects(); loadProject(hm&&PROJECTS.find(x=>x.key===hm[1])?hm[1]:'qasimiya3'); if(hm&&BY[hm[2]]){pick(hm[2]); requestAnimationFrame(()=>centerOn(BY[hm[2]],false));}
+renderProjects(); loadProject(hm&&PROJECTS.find(x=>x.key===hm[1])?hm[1]:'qasimiya1'); if(hm&&BY[hm[2]]){pick(hm[2]); requestAnimationFrame(()=>centerOn(BY[hm[2]],false));}
 showInf(0); enhance(); $('chgLoc').onclick=()=>go('#projects'); {const on=new Set(), io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?on.add(e.target):on.delete(e.target)); $('fv').classList.toggle('away',on.size>0)},{threshold:.15}); io.observe($('lead')); io.observe($('hero')); io.observe(document.querySelector('.plan-grid'));} $('calcX').onclick=()=>{document.body.classList.remove('show-calc'); go('#plan');};
 $('prjSel').addEventListener('change',e=>loadProject(e.target.value));
 window.addEventListener('resize',()=>setZoom(st.zoom));
