@@ -1,5 +1,5 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>body{margin:0}</style>
-<title>Купить землю в ОАЭ под склад или застройку</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>body{margin:0}</style>
+<title>Buy Land in the UAE</title><link rel="canonical" href="https://landpick.ae/"><link rel="alternate" hreflang="en" href="https://landpick.ae/"><link rel="alternate" hreflang="ru" href="https://landpick.ae/ru.html"><link rel="alternate" hreflang="ar" href="https://landpick.ae/ar.html"><link rel="alternate" hreflang="x-default" href="https://landpick.ae/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap">
@@ -114,7 +114,7 @@ body[data-kind="res"] .offer .lead{display:none}
 .mini-btn{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:10px;font-weight:700;font-size:13.5px;cursor:pointer;color:var(--ink)}
 .mini-btn:hover{border-color:var(--green)}
 .mini-btn[disabled]{opacity:.4;cursor:not-allowed}
-#printOffer{display:none}
+#printOffer{display:none}.ofm{position:fixed;inset:0;z-index:120;background:rgba(10,20,14,.55);display:flex;align-items:center;justify-content:center;padding:16px}.ofm[hidden]{display:none}.ofm-box{background:#fff;border-radius:18px;max-width:520px;width:100%;max-height:92vh;overflow:auto;padding:24px 22px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.3)}.ofm-box h3{margin:0 28px 14px 0;font-size:20px}.ofm-x{position:absolute;top:10px;right:12px;border:0;background:none;font-size:28px;line-height:1;cursor:pointer;color:var(--ink)}.ofm-seg{display:flex;gap:8px;margin:0 0 14px}.ofm-seg button{flex:1;border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:11px 8px;font-weight:700;font-size:14px;cursor:pointer;color:var(--ink)}.ofm-seg button[aria-pressed=true]{border-color:var(--green);background:var(--green-soft);color:var(--green-ink)}.ofm-lab{font-size:12.5px;font-weight:700;opacity:.7;margin:12px 0 6px}.ofm-big{font-size:30px;font-weight:800;margin:6px 0 2px}.ofm-save{background:var(--green-soft);color:var(--green-ink);border-radius:10px;padding:9px 12px;font-size:13.5px;font-weight:700;margin:10px 0}.ofm-tab{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0 14px}.ofm-tab td{padding:6px 0;border-bottom:1px solid #e6e6e6}.ofm-tab td+td{text-align:right;font-weight:700}.ofm-box input[type=range]{width:100%;accent-color:var(--green)}.ofm-note{font-size:12px;opacity:.7;margin:4px 0 12px}
 @media print{body>*:not(#printOffer){display:none!important}#printOffer{display:block!important;font-family:var(--f);color:#111;padding:24px}
 #printOffer h1{font-size:28px;margin:0 0 4px}#printOffer .pr{font-size:34px;font-weight:800;margin:14px 0}
 #printOffer table{width:100%;border-collapse:collapse;font-size:14px}#printOffer td{padding:7px 0;border-bottom:1px solid #ddd}#printOffer td+td{text-align:right;font-weight:700}
@@ -496,7 +496,7 @@ form input[readonly]{background:var(--green-soft);border-color:transparent;color
 }
 
 /* 13.10: значки контактов, карта логистики */
-@media (max-width:560px){.logo{font-size:0!important;gap:0}.nav a[href$=".html"],.nav .nav-blog{font-size:12.5px}.nav{gap:8px!important}} @media (max-width:860px){.nav .wa-top .hide-m{display:none}} @media (max-width:365px){.nav .nav-blog{display:none}}
+@media (max-width:560px){.logo{font-size:0!important;gap:0}.nav a[href$=".html"]{font-size:12.5px}.nav{gap:8px!important}}
 .contacts a{display:inline-flex;align-items:center;gap:10px;padding:10px 20px 10px 10px;font-size:16px;box-shadow:0 8px 22px rgba(0,0,0,.18)}
 .contacts a .ic{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:#fff;flex:none}
 .contacts a .ic svg{width:21px;height:21px}
@@ -739,117 +739,117 @@ html[dir=rtl] .chg-loc::before{content:"→"}
 </style>
 
 <header class="hdr gutter" id="hdr">
-  <a class="logo" href="#top"><span class="flag" aria-hidden="true"></span>ЗЕМЛЯ В ОАЭ</a>
+  <a class="logo" href="#top"><span class="flag" aria-hidden="true"></span>UAE LAND</a>
   <nav class="nav">
-    <a class="nav-blog" href="blog/">Блог</a><a href="en.html">EN</a><a href="ar.html">AR</a>
-    <div class="cur" role="group" aria-label="Валюта"><button id="cur-aed" aria-pressed="true">AED</button><button id="cur-usd" aria-pressed="false">USD</button></div><div class="cur hide-m" role="group" aria-label="Единицы площади"><button id="u-m" aria-pressed="true">м²</button><button id="u-ft" aria-pressed="false">фут²</button></div>
+    <a href="ru.html">RU</a><a href="ar.html">AR</a>
+    <div class="cur" role="group" aria-label="Currency"><button id="cur-aed" aria-pressed="true">AED</button><button id="cur-usd" aria-pressed="false">USD</button></div><div class="cur hide-m" role="group" aria-label="Area units"><button id="u-m" aria-pressed="true">m²</button><button id="u-ft" aria-pressed="false">sq ft</button></div>
     <a class="wa-top" href="https://wa.me/971558722035" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><span class="hide-m">+971 55 872 2035</span></a>
-    <a class="btn cta" href="#lead">Заявка</a>
+    <a class="btn cta" href="#lead">Enquire</a>
   </nav>
 </header>
 
 <main id="top">
   <section class="hero" id="hero">
     <div class="hero-pin">
-      <div class="hero-img" id="heroImg"><img src="aerial.jpg" alt="Аэрофото квартала складов в Касимии, Шарджа"></div>
+      <div class="hero-img" id="heroImg"><img src="aerial.jpg" alt="Aerial view of the warehouse district in Al Qasimiya, Sharjah"></div>
       <p class="hero-tag" id="heroTag"></p>
       <div class="hero-big" id="heroBig">
         
-        <h1>Земля в Эмиратах <em>под склады, производство и жильё</em></h1>
-        <span class="fh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 4l9 6.5"/><path d="M5 9.5V20h14V9.5"/><circle cx="12" cy="13" r="2.2"/><path d="M12 15.2V18"/></svg><span class="fw"><b>FREEHOLD</b><small>полное право собственности 100%</small></span></span>
+        <h1>Land in the UAE <em>for warehouses, manufacturing and homes</em></h1>
+        <span class="fh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 4l9 6.5"/><path d="M5 9.5V20h14V9.5"/><circle cx="12" cy="13" r="2.2"/><path d="M12 15.2V18"/></svg><span class="fw"><b>FREEHOLD</b><small>100% full ownership</small></span></span>
         <div class="kpis num" id="kpis"></div>
-        <div class="hero-cta"><a class="btn cta" href="#plan">Выбрать участок</a></div>
+        <div class="hero-cta"><a class="btn cta" href="#plan">Choose a plot</a></div>
       </div>
     </div>
   </section>
 
 
   <section class="projects gutter" id="projects">
-    <div class="blockhead"><div><h2 class="h2">Выберите <em>локацию</em></h2></div></div>
+    <div class="blockhead"><div><h2 class="h2">Choose a <em>location</em></h2></div></div>
     <div class="prj-grid" id="prjGrid"></div>
   </section>
 
   <section class="plan gutter" id="plan">
     <div class="blockhead">
-      <h2 class="h2">Выберите <em>участок</em></h2>
+      <h2 class="h2">Choose your <em>plot</em></h2>
     </div>
-    <div class="prjbar"><label for="prjSel">Локация</label><select id="prjSel"></select><span id="prjName"></span><button class="chg-loc" type="button" id="chgLoc">Сменить локацию</button></div>
-    <div class="locmap"><iframe id="gmap" title="Локация на карте" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><div class="lmap" id="lmap"><div class="lm-cap"><h3>Рядом трассы и порты</h3><p>От <b id="lmFrom"></b> по дороге, ориентировочно. Выберите другую локацию выше, и расстояния пересчитаются. Внутри квартала дороги 21–24 м, проезжают фуры.</p></div><div class="mapbox" id="lmBox"><img src="logmap.jpg" alt=""><svg viewBox="0 0 1600 1037" preserveAspectRatio="none"></svg><div class="lps"></div><span class="lm-attr">Карта: Esri, HERE, Garmin, © OpenStreetMap</span></div></div><div class="lm-t"><span class="k">Где это</span><b id="lmName"></b><p id="lmText"></p><span class="k lm-k2">Расстояния по дороге</span><ul class="lm-list" id="lmList"></ul><a id="lmLink" class="btn outline" target="_blank" rel="noopener">Открыть в Google Картах</a></div></div>
+    <div class="prjbar"><label for="prjSel">Location</label><select id="prjSel"></select><span id="prjName"></span><button class="chg-loc" type="button" id="chgLoc">Change location</button></div>
+    <div class="locmap"><iframe id="gmap" title="Location on the map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><div class="lmap" id="lmap"><div class="lm-cap"><h3>Close to highways and ports</h3><p>Approximate road distances from <b id="lmFrom"></b>. Pick another location above and they update. Internal roads are 21–24 m wide, trucks pass easily.</p></div><div class="mapbox" id="lmBox"><img src="logmap.jpg" alt=""><svg viewBox="0 0 1600 1037" preserveAspectRatio="none"></svg><div class="lps"></div><span class="lm-attr">Map: Esri, HERE, Garmin, © OpenStreetMap</span></div></div><div class="lm-t"><span class="k">Where it is</span><b id="lmName"></b><p id="lmText"></p><span class="k lm-k2">Road distances</span><ul class="lm-list" id="lmList"></ul><a id="lmLink" class="btn outline" target="_blank" rel="noopener">Open in Google Maps</a></div></div>
     <div class="pstats num" id="planStats"></div>
     <div class="tools">
       <div class="chips">
-        <button class="chip" id="f-free" aria-pressed="true"><i></i>Только свободные</button>
-        <div class="fgrp"><span class="plab">Площадь</span><div class="seg"><button class="chip" data-area="all" aria-pressed="true">Любая площадь</button>
-        <button class="chip" data-area="s" aria-pressed="false">до 750 м²</button>
-        <button class="chip" data-area="m" aria-pressed="false">750-900 м²</button>
-        <button class="chip" data-area="l" aria-pressed="false">от 900 м²</button></div></div><div class="fgrp" id="priceGrp"><span class="plab">Цена</span><div class="seg"><button class="chip" data-price="all" aria-pressed="true">Любая цена</button><button class="chip" data-price="a" aria-pressed="false"></button><button class="chip" data-price="b" aria-pressed="false"></button><button class="chip" data-price="c" aria-pressed="false"></button></div></div>
+        <button class="chip" id="f-free" aria-pressed="true"><i></i>Available only</button>
+        <div class="fgrp"><span class="plab">Size</span><div class="seg"><button class="chip" data-area="all" aria-pressed="true">Any size</button>
+        <button class="chip" data-area="s" aria-pressed="false">under 750 m²</button>
+        <button class="chip" data-area="m" aria-pressed="false">750–900 m²</button>
+        <button class="chip" data-area="l" aria-pressed="false">900 m² and up</button></div></div><div class="fgrp" id="priceGrp"><span class="plab">Price</span><div class="seg"><button class="chip" data-price="all" aria-pressed="true">Any price</button><button class="chip" data-price="a" aria-pressed="false"></button><button class="chip" data-price="b" aria-pressed="false"></button><button class="chip" data-price="c" aria-pressed="false"></button></div></div>
       </div>
       <div class="chips">
       </div>
     </div>
     <div class="chips purp" id="purpChips"></div>
-    <div class="found" id="found"></div><div class="legend-in"><span><i style="background:var(--green-2)"></i>Свободен</span><span><i style="background:#B8BEC5"></i>Продан</span><span><i style="background:#fff;outline:1.5px solid var(--ink)"></i>Выбран</span></div>
+    <div class="found" id="found"></div><div class="legend-in"><span><i style="background:var(--green-2)"></i>Available</span><span><i style="background:#B8BEC5"></i>Sold</span><span><i style="background:#fff;outline:1.5px solid var(--ink)"></i>Selected</span></div>
     <div class="plan-grid">
-      <div class="vp-wrap"><div class="mapzoom"><button id="zin" aria-label="Приблизить">+</button><button id="zout" aria-label="Отдалить">−</button><button id="zfit" aria-label="Вся карта">Вся карта</button></div>
-        <div class="viewport" id="vp" data-lenis-prevent><svg id="map" viewBox="20 218 1160 212" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Генплан участков"><image href="map_qasimiya3.jpg" x="20" y="218" width="1160" height="212" preserveAspectRatio="none"/><g id="plots"></g></svg></div>
+      <div class="vp-wrap"><div class="mapzoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zfit" aria-label="Whole map">Fit</button></div>
+        <div class="viewport" id="vp" data-lenis-prevent><svg id="map" viewBox="20 218 1160 212" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plot master plan"><image href="map_qasimiya3.jpg" x="20" y="218" width="1160" height="212" preserveAspectRatio="none"/><g id="plots"></g></svg></div>
       </div>
       <aside class="card" id="card" aria-live="polite"></aside>
     </div>
   </section>
 
   <section class="offer gutter" id="offer">
-    <div class="blockhead"><div><h2 class="h2" id="offerTitle">Расчёт</h2></div><button class="calc-x" id="calcX" type="button">Скрыть расчёт</button><div hidden><p class="lead">Купили, построили, сдаёте. Выберите два варианта ниже, остальное посчитается само.</p></div></div>
+    <div class="blockhead"><div><h2 class="h2" id="offerTitle">Returns</h2></div><button class="calc-x" id="calcX" type="button">Hide calculation</button><div hidden><p class="lead">Buy, build, lease. Pick two options below and the rest is calculated for you.</p></div></div>
     <div class="resinfo" id="resInfo" hidden></div>
     <div class="choices">
-      <div class="choice"><span class="q">Что строим</span><div class="seg2" id="segBuild"><button data-b="wh" aria-pressed="false">Только склад</button><button data-b="of" aria-pressed="true">Склад и офис внутри</button></div></div>
-      <div class="choice"><span class="q">Аренда склада в районе</span><div class="seg2" id="segRent"><button data-r="38" aria-pressed="false">Пессимистично<small></small></button><button data-r="45" aria-pressed="true">Реально<small></small></button><button data-r="52" aria-pressed="false">Оптимистично<small></small></button></div></div>
+      <div class="choice"><span class="q">What you build</span><div class="seg2" id="segBuild"><button data-b="wh" aria-pressed="false">Warehouse only</button><button data-b="of" aria-pressed="true">Warehouse with office</button></div></div>
+      <div class="choice"><span class="q">Warehouse rent in the area</span><div class="seg2" id="segRent"><button data-r="38" aria-pressed="false">Pessimistic<small></small></button><button data-r="45" aria-pressed="true">Realistic<small></small></button><button data-r="52" aria-pressed="false">Optimistic<small></small></button></div></div>
     </div>
     <div class="story" id="story"></div>
     <div class="verdict num" id="verdict"></div>
-    <p class="disc foot-roi">* Расчёт сделан по сегодняшним ценам, без роста аренды и без роста стоимости земли. Реальный доход может быть и выше, и ниже: зависит от рынка.</p>
+    <p class="disc foot-roi">* Figures use today’s prices, without rent indexation or land value growth. Actual returns can be higher or lower depending on the market.</p>
     <div class="more">
-      <details class="acc"><summary>Смета стройки по статьям</summary><div class="rows num" id="build-t"></div><p class="note">Ставки взяты из расчёта консультанта по участку 1974 и пересчитаны на площадь выбранного участка. Точная смета готовится под проект.</p></details>
-      <details class="acc"><summary>Настроить цифры вручную</summary>
+      <details class="acc"><summary>Construction cost breakdown</summary><div class="rows num" id="build-t"></div><p class="note">Rates come from the consultant’s cost study for plot 1974, scaled to the selected plot. A detailed estimate is prepared per project.</p></details>
+      <details class="acc"><summary>Fine-tune the numbers</summary>
         <div class="inputs">
-          <div class="field"><div class="top"><label for="cov">Сколько участка под склад</label><output id="cov-o"></output></div><input type="range" id="cov" min="40" max="80" step="1" value="71"><small>Обычно 70%, остальное двор и проезд</small></div>
-          <label class="check"><input type="checkbox" id="mz" checked>Офис на втором ярусе внутри склада</label>
-          <div class="field" id="mz-f"><div class="top"><label for="mzp">Площадь офиса от площади склада</label><output id="mzp-o"></output></div><input type="range" id="mzp" min="20" max="100" step="1" value="48"></div>
-          <div class="field"><div class="top"><label for="rate">Цена стройки за фут²</label><output id="rate-o"></output></div><input type="range" id="rate" min="140" max="260" step="5" value="190"><small>По расчёту консультанта для склада высотой 13 м</small></div>
-          <div class="field"><div class="top"><label for="rent">Аренда склада за фут² в год</label><output id="rent-o"></output></div><input type="range" id="rent" min="20" max="70" step="1" value="45"></div>
-          <div class="field"><div class="top"><label for="occ">Сколько времени склад сдан</label><output id="occ-o"></output></div><input type="range" id="occ" min="60" max="100" step="1" value="95"></div>
-          <div class="field"><div class="top"><label for="exp">Расходы на содержание</label><output id="exp-o"></output></div><input type="range" id="exp" min="0" max="20" step="1" value="7"><small>Обслуживание, страховка, управление</small></div>
+          <div class="field"><div class="top"><label for="cov">Share of the plot built on</label><output id="cov-o"></output></div><input type="range" id="cov" min="40" max="80" step="1" value="71"><small>Usually 70%, the rest is yard and access</small></div>
+          <label class="check"><input type="checkbox" id="mz" checked>Office on a mezzanine inside the warehouse</label>
+          <div class="field" id="mz-f"><div class="top"><label for="mzp">Office area as a share of the warehouse</label><output id="mzp-o"></output></div><input type="range" id="mzp" min="20" max="100" step="1" value="48"></div>
+          <div class="field"><div class="top"><label for="rate">Build cost per sq ft</label><output id="rate-o"></output></div><input type="range" id="rate" min="140" max="260" step="5" value="190"><small>From the consultant’s study for a 13 m warehouse</small></div>
+          <div class="field"><div class="top"><label for="rent">Warehouse rent per sq ft per year</label><output id="rent-o"></output></div><input type="range" id="rent" min="20" max="70" step="1" value="45"></div>
+          <div class="field"><div class="top"><label for="occ">Occupancy</label><output id="occ-o"></output></div><input type="range" id="occ" min="60" max="100" step="1" value="95"></div>
+          <div class="field"><div class="top"><label for="exp">Running costs</label><output id="exp-o"></output></div><input type="range" id="exp" min="0" max="20" step="1" value="7"><small>Maintenance, insurance, management</small></div>
         </div>
       </details>
-      <details class="acc"><summary>Доход от аренды по строкам</summary><div class="rows num" id="rent-t"></div></details>
+      <details class="acc"><summary>Rental income breakdown</summary><div class="rows num" id="rent-t"></div></details>
     </div>
   </section>
 
   <section class="team gutter" id="team">
     <div class="team-grid">
-      <div class="tv"><video id="teamVid" src="team.mp4" poster="team.jpg" controls playsinline preload="none"><track kind="subtitles" src="team_ru.vtt" srclang="ru" label="Русский" default></video></div>
+      <div class="tv"><video id="teamVid" src="team.mp4" poster="team.jpg" controls playsinline preload="none"><track kind="subtitles" src="team_en.vtt" srclang="en" label="English" default></video></div>
       <div class="tt">
-        <h2 class="h2">Покажем участок <em>на месте</em></h2>
-        <p class="lead">Оставьте заявку, и мы отвезём вас на локацию: покажем землю, дороги и коммуникации.</p>
-        <div class="tbtn"><a class="btn cta" href="#lead">Оставить заявку</a></div>
+        <h2 class="h2">See the plot <em>in person</em></h2>
+        <p class="lead">Leave an enquiry and we will take you to the location to see the land, roads and utilities.</p>
+        <div class="tbtn"><a class="btn cta" href="#lead">Leave an enquiry</a></div>
       </div>
     </div>
   </section>
 
   <section class="types gutter">
-    <div class="blockhead"><div><h2 class="h2">Сколько стоит и <em>сколько приносит</em></h2><p class="lead">Три участка разного размера. Цифры с учётом стройки склада под ключ и сдачи в аренду. Выгода зависит от размера участка: два или четыре соседних участка выгоднее, стройка на них выходит дешевле.</p></div></div>
+    <div class="blockhead"><div><h2 class="h2">What it costs and <em>what it earns</em></h2><p class="lead">Three plots of different sizes. Figures include a turnkey warehouse and leasing it out. The return depends on plot size: two or four adjacent plots pay off better, as building on them costs less.</p></div></div>
     <div class="type-grid" id="types"></div>
-    <p class="disc">* Расчёт сделан по сегодняшним ценам, без роста аренды и без роста стоимости земли. Реальный доход может быть и выше, и ниже: зависит от рынка.</p>
+    <p class="disc">* Figures use today’s prices, without rent indexation or land value growth. Actual returns can be higher or lower depending on the market.</p>
   </section>
 
   <section class="infra gutter" id="infra">
-    <div class="blockhead"><h2 class="h2">Всё уже <em>подведено</em></h2></div>
+    <div class="blockhead"><h2 class="h2">Everything is <em>already in place</em></h2></div>
     <div class="itabs" role="tablist">
-      <button class="itab" role="tab" data-i="0" aria-selected="true"><b>Свет, вода и газ</b><span>Коммуникации к участку</span><div class="tl"><i></i></div></button>
-      <button class="itab" role="tab" data-i="1" aria-selected="false"><b>Что строить</b><span>Склад 13 м с офисом</span><div class="tl"><i></i></div></button>
-      <button class="itab" role="tab" data-i="2" aria-selected="false"><b>Логистика</b><span>Дубай, Абу-Даби и порты</span><div class="tl"><i></i></div></button>
+      <button class="itab" role="tab" data-i="0" aria-selected="true"><b>Power, water and gas</b><span>Utilities to every plot</span><div class="tl"><i></i></div></button>
+      <button class="itab" role="tab" data-i="1" aria-selected="false"><b>What you can build</b><span>13 m warehouse with office</span><div class="tl"><i></i></div></button>
+      <button class="itab" role="tab" data-i="2" aria-selected="false"><b>Logistics</b><span>Dubai, Abu Dhabi and ports</span><div class="tl"><i></i></div></button>
     </div>
     <div class="iview">
-      <div class="iphoto"><img class="on" src="road.jpg" alt="Новая дорога и коммуникации"><img src="warehouse.jpg" alt="Готовый склад"><img src="aerial.jpg" alt="Квартал сверху"></div>
+      <div class="iphoto"><img class="on" src="road.jpg" alt="New road and utilities"><img src="warehouse.jpg" alt="Finished warehouse"><img src="aerial.jpg" alt="The district from above"></div>
       <div class="itext" id="itext"></div>
     </div>
   </section>
@@ -857,19 +857,19 @@ html[dir=rtl] .chg-loc::before{content:"→"}
   <section class="final gutter" id="lead">
     <div class="final-grid">
       <div>
-        <h2>Оставьте заявку</h2>
-        <p class="nsteps-h">Что будет после заявки</p><ul class="nsteps"><li><i>1</i><div><b>В течение дня</b><span>Менеджер напишет в WhatsApp или позвонит</span></div></li><li><i>2</i><div><b>Полное предложение</b><span>Цена, условия и PDF по выбранному участку</span></div></li><li><i>3</i><div><b>Показ на месте</b><span>Отвезём на локацию и покажем землю, дороги и коммуникации</span></div></li></ul><div class="contacts"><a class="wa" href="https://wa.me/971558722035" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></span>WhatsApp +971 55 872 2035</a><a class="tg" href="https://t.me/investgcc" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13 1.2 11.5c-1.1-.3-1.1-1.1.2-1.6L20.5 2.6c.9-.3 1.7.2 1.4 1.7z"/></svg></span>Telegram @investgcc</a></div>
+        <h2>Leave an enquiry</h2>
+        <p class="nsteps-h">What happens next</p><ul class="nsteps"><li><i>1</i><div><b>Within a day</b><span>A manager will message you on WhatsApp or call</span></div></li><li><i>2</i><div><b>Full offer</b><span>Price, terms and a PDF for the selected plot</span></div></li><li><i>3</i><div><b>Site visit</b><span>We take you to the location to see the land, roads and utilities</span></div></li></ul><div class="contacts"><a class="wa" href="https://wa.me/971558722035" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></span>WhatsApp +971 55 872 2035</a><a class="tg" href="https://t.me/investgcc" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13 1.2 11.5c-1.1-.3-1.1-1.1.2-1.6L20.5 2.6c.9-.3 1.7.2 1.4 1.7z"/></svg></span>Telegram @investgcc</a></div>
         
       </div>
       <div class="fcard">
-        <form id="lead-f" name="lead" method="POST" data-netlify="true" netlify-honeypot="bot-field"><input type="hidden" name="form-name" value="lead"><input type="hidden" name="lang" value="ru"><p hidden><label>Не заполнять<input name="bot-field"></label></p>
-          <label>Имя<input id="l-name" name="name" required autocomplete="name"></label>
-          <label>Телефон или WhatsApp<span class="phone"><select id="l-cc" name="country_code" aria-label="Код страны"><option value="+971">🇦🇪 +971</option><option value="+7">🇷🇺 +7</option><option value="+7 KZ">🇰🇿 +7</option><option value="+998">🇺🇿 +998</option><option value="+996">🇰🇬 +996</option><option value="+380">🇺🇦 +380</option><option value="+966">🇸🇦 +966</option><option value="+91">🇮🇳 +91</option><option value="+92">🇵🇰 +92</option><option value="+44">🇬🇧 +44</option><option value="+49">🇩🇪 +49</option><option value="+90">🇹🇷 +90</option><option value="other">другой</option></select><input id="l-phone" name="phone" required inputmode="tel" autocomplete="tel-national" placeholder="55 123 4567"></span></label>
+        <form id="lead-f" name="lead" method="POST" data-netlify="true" netlify-honeypot="bot-field"><input type="hidden" name="form-name" value="lead"><input type="hidden" name="lang" value="en"><p hidden><label>Не заполнять<input name="bot-field"></label></p>
+          <label>Name<input id="l-name" name="name" required autocomplete="name"></label>
+          <label>Phone or WhatsApp<span class="phone"><select id="l-cc" name="country_code" aria-label="Country code"><option value="+971">🇦🇪 +971</option><option value="+7">🇷🇺 +7</option><option value="+7 KZ">🇰🇿 +7</option><option value="+998">🇺🇿 +998</option><option value="+996">🇰🇬 +996</option><option value="+380">🇺🇦 +380</option><option value="+966">🇸🇦 +966</option><option value="+91">🇮🇳 +91</option><option value="+92">🇵🇰 +92</option><option value="+44">🇬🇧 +44</option><option value="+49">🇩🇪 +49</option><option value="+90">🇹🇷 +90</option><option value="other">other</option></select><input id="l-phone" name="phone" required inputmode="tel" autocomplete="tel-national" placeholder="55 123 4567"></span></label>
           <label class="full">Email<input id="l-email" name="email" type="email" autocomplete="email" placeholder="name@mail.com"></label>
-          <label class="full">Участки в заявке<input id="l-plot" name="plot" readonly></label>
-          <label class="full">Комментарий<textarea id="l-msg" name="comment" rows="2" placeholder="Например: склад под аренду"></textarea></label>
-          <button class="btn cta full">Отправить заявку</button>
-          <p class="consent">Нажимая «Отправить заявку», вы соглашаетесь на обработку персональных данных согласно <a href="privacy.html" target="_blank">Политике конфиденциальности</a>.</p>
+          <label class="full">Plots in your enquiry<input id="l-plot" name="plot" readonly></label>
+          <label class="full">Comment<textarea id="l-msg" name="comment" rows="2" placeholder="For example: warehouse to lease out"></textarea></label>
+          <button class="btn cta full">Send enquiry</button>
+          <p class="consent">By clicking “Send enquiry”, you agree to the processing of your personal data under our <a href="privacy-en.html" target="_blank">Privacy Policy</a>.</p>
         </form>
       </div>
     </div>
@@ -879,23 +879,23 @@ html[dir=rtl] .chg-loc::before{content:"→"}
 </main>
 <footer class="sitefoot"><div class="gutter">
   <div class="sf-grid">
-    <div><div class="sf-logo"><span class="flag" aria-hidden="true"></span>ЗЕМЛЯ В ОАЭ</div><p>Земельные участки в Шардже под склады, производство и жильё. Полная собственность (freehold) для иностранцев.</p></div>
-    <div><h4>Разделы</h4><ul><li><a href="#projects">Локации</a></li><li><a href="#plan">Участки</a></li><li><a href="blog/">Блог</a></li><li><a href="#team">Показ на месте</a></li><li><a href="#lead">Заявка</a></li></ul></div>
-    <div><h4>Документы</h4><ul><li><a href="privacy.html">Политика конфиденциальности</a></li><li><a href="privacy.html#terms">Условия использования</a></li></ul></div>
+    <div><div class="sf-logo"><span class="flag" aria-hidden="true"></span>UAE LAND</div><p>Land plots in Sharjah for warehouses, manufacturing and homes. Full freehold ownership for foreigners.</p></div>
+    <div><h4>Sections</h4><ul><li><a href="#projects">Locations</a></li><li><a href="#plan">Plots</a></li><li><a href="#team">Site visit</a></li><li><a href="#lead">Enquiry</a></li></ul></div>
+    <div><h4>Legal</h4><ul><li><a href="privacy-en.html">Privacy Policy</a></li><li><a href="privacy-en.html#terms">Terms of Use</a></li></ul></div>
   </div>
-  <div class="sf-bot"><span>© 2026 Земля в ОАЭ. Все права защищены.</span><span>Цены и условия ориентировочные и не являются публичной офертой. 1 USD = 3,6725 AED</span></div>
+  <div class="sf-bot"><span>© 2026 UAE Land. All rights reserved.</span><span>Prices and terms are indicative and do not constitute a public offer. 1 USD = 3.6725 AED</span></div>
 </div></footer>
 
-<div class="fv" id="fv"><button class="fv-x" id="fvX" aria-label="Закрыть видео">×</button><video id="fvV" src="team.mp4" poster="team.jpg" muted autoplay loop playsinline preload="metadata"></video><span class="fv-l">Смотреть со звуком</span></div>
+<div class="fv" id="fv"><button class="fv-x" id="fvX" aria-label="Close video">×</button><video id="fvV" src="team.mp4" poster="team.jpg" muted autoplay loop playsinline preload="metadata"></video><span class="fv-l">Watch with sound</span></div>
 <div class="thx" id="thx" hidden><div class="thx-box" role="dialog" aria-modal="true" aria-labelledby="thxT">
-  <button class="thx-x" id="thxX" aria-label="Закрыть">×</button>
+  <button class="thx-x" id="thxX" aria-label="Close">×</button>
   <div class="thx-ok">✓</div>
   <h3 id="thxT"></h3>
-  <p>Менеджер свяжется с вами в течение дня. Не хотите ждать? Напишите нам сами:</p>
+  <p>A manager will contact you within a day. Don’t want to wait? Message us now:</p>
   <a class="btn wa" href="https://wa.me/971558722035" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp +971 55 872 2035</a>
-  <a class="thx-tg" href="https://t.me/investgcc" target="_blank" rel="noopener">или в Telegram @investgcc</a>
+  <a class="thx-tg" href="https://t.me/investgcc" target="_blank" rel="noopener">or Telegram @investgcc</a>
 </div></div>
-<div id="printOffer"></div>
+<div class="ofm" id="ofm" hidden><div class="ofm-box" role="dialog" aria-modal="true" aria-labelledby="ofmT"><button class="ofm-x" id="ofmX" type="button" aria-label="Close">&times;</button><h3 id="ofmT"></h3><div id="ofmBody"></div><button class="btn green" id="ofmGo" type="button"></button></div></div><div id="printOffer"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
@@ -919,13 +919,13 @@ function toPlot(r,shape){ const o={id:r[0],area:r[1]||0,price:r[2]||null,st:r[3]
 const USD = 3.6725, FT = 10.7639;
 const st = {cart:[], cur:'AED', unit:'m', free:true, area:'all', zoom:1, sel:null};
 const $ = id=>document.getElementById(id);
-const nf = new Intl.NumberFormat('ru-RU',{maximumFractionDigits:0});
-const nf1f = new Intl.NumberFormat('ru-RU',{minimumFractionDigits:1,maximumFractionDigits:1});
+const nf = new Intl.NumberFormat('en-US',{maximumFractionDigits:0});
+const nf1f = new Intl.NumberFormat('en-US',{minimumFractionDigits:1,maximumFractionDigits:1});
 const pct = n => nf1f.format(n)+'%';
-const nf1 = new Intl.NumberFormat('ru-RU',{maximumFractionDigits:1});
-const nf2 = new Intl.NumberFormat('ru-RU',{maximumFractionDigits:2});
+const nf1 = new Intl.NumberFormat('en-US',{maximumFractionDigits:1});
+const nf2 = new Intl.NumberFormat('en-US',{maximumFractionDigits:2});
 const money = aed => aed==null||isNaN(aed) ? L('Цена по запросу','Price on request') : st.cur==='AED' ? nf.format(aed)+' AED' : '$'+nf.format(aed/USD);
-/* Особая цена Al Rasikhoon при оплате за 3 месяца, AED за фут² (Омар 01.11). Рассрочку на сайте не показываем. */
+/* Особая цена Al Rasikhoon при оплате за 3 месяца, AED за фут² (Омар 01.11). Рассрочка - в оффере (09.12). */
 const SPEC={qasimiya1:115,qasimiya2:105,qasimiya3:95};
 const TP={ru:['Особая цена'],en:['Special price'],ar:['سعر خاص']}[document.documentElement.lang]||['Особая цена'];
 const specP=(p,key=(typeof PRJ!=='undefined'&&PRJ?PRJ.key:''))=>{ const r=SPEC[key]; if(!r||!p.price||!p.area) return null;
@@ -933,10 +933,10 @@ const specP=(p,key=(typeof PRJ!=='undefined'&&PRJ?PRJ.key:''))=>{ const r=SPEC[k
 const eff=p=>specP(p)||p.price;
 /* короткая запись больших сумм: 1,35 млн AED */
 const short = aed => { if(aed==null||isNaN(aed)) return L('по запросу','on request'); const x=st.cur==='AED'?aed:aed/USD, pre=st.cur==='AED'?'':'$', suf=st.cur==='AED'?' AED':'';
-  if(x>=1e6) return pre+nf2.format(x/1e6)+' млн'+suf; if(x>=1e3) return pre+nf.format(x/1e3)+' тыс.'+suf; return pre+nf.format(x)+suf; };
-const years = n => nf1f.format(Math.round(n*10)/10)+' года';
-const area = m2 => !m2 ? '—' : st.unit==='m' ? nf.format(m2)+' м²' : nf.format(m2*FT)+' фут²';
-const perArea = (aed,m2) => !aed||!m2 ? '' : st.unit==='m' ? money(aed/m2)+' за м²' : money(aed/(m2*FT))+' за фут²';
+  if(x>=1e6) return pre+nf2.format(x/1e6)+'M'+suf; if(x>=1e3) return pre+nf.format(x/1e3)+'K'+suf; return pre+nf.format(x)+suf; };
+const years = n => nf1f.format(Math.round(n*10)/10)+' years';
+const area = m2 => !m2 ? '—' : st.unit==='m' ? nf.format(m2)+' m²' : nf.format(m2*FT)+' sq ft';
+const perArea = (aed,m2) => !aed||!m2 ? '' : st.unit==='m' ? money(aed/m2)+' per m²' : money(aed/(m2*FT))+' per sq ft';
 const purpOk = p => st.purp==='all' || purpOf(p).includes(st.purp) || (p.st===1&&PRJ.purps.includes(st.purp));
 const areaOk = p => st.area==='all' || (st.area==='s'&&p.area<AQ[0]) || (st.area==='m'&&p.area>=AQ[0]&&p.area<=AQ[1]) || (st.area==='l'&&p.area>AQ[1]);
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -996,14 +996,14 @@ g.addEventListener('click',e=>{ if(moved){moved=false;return} const id=e.target.
 g.addEventListener('keydown',e=>{ if((e.key==='Enter'||e.key===' ')&&e.target.dataset?.id){e.preventDefault();pick(e.target.dataset.id)} });
 $('f-free').onclick=e=>{st.free=!st.free; e.currentTarget.setAttribute('aria-pressed',st.free); paint()};
 document.querySelectorAll('[data-area]').forEach(b=>b.onclick=()=>{st.area=b.dataset.area; document.querySelectorAll('[data-area]').forEach(x=>x.setAttribute('aria-pressed',x===b)); paint()});
-if(0)$('search').addEventListener('submit',e=>{e.preventDefault(); const q0=$('q').value.replace(/\D/g,''), v=BY[q0]?q0:q0.padStart(4,'0'); if(BY[v]){pick(v);centerOn(BY[v])} else {$('q').value=''; $('q').placeholder='Нет такого';}});
+if(0)$('search').addEventListener('submit',e=>{e.preventDefault(); const q0=$('q').value.replace(/\D/g,''), v=BY[q0]?q0:q0.padStart(4,'0'); if(BY[v]){pick(v);centerOn(BY[v])} else {$('q').value=''; $('q').placeholder='Not found';}});
 function seg(a,b,key,vals){ const set=i=>{st[key]=vals[i]; $(a).setAttribute('aria-pressed',i===0); $(b).setAttribute('aria-pressed',i===1); render()}; $(a).onclick=()=>set(0); $(b).onclick=()=>set(1); }
 seg('cur-aed','cur-usd','cur',['AED','USD']); seg('u-m','u-ft','unit',['m','ft']);
 
 /* иконки удобств: один стиль линий */
 const IC={bolt:'<path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/>',drop:'<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/>',road:'<path d="M8 3 4 21M16 3l4 18M12 5v3M12 11v3M12 17v3"/>',flame:'<path d="M12 3c1 3.5 5 6 5 10.5a5 5 0 0 1-10 0c0-2.4 1.2-4 2.5-5.2.3 1.7 1 2.7 2 3.2C11 9 11 6 12 3z"/>',plug:'<path d="M9 3v5M15 3v5M6 8h12v4a6 6 0 0 1-12 0V8zM12 18v3"/>'};
 const ico=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
-const FEATS=`<div class="feat">${ico('bolt')}<div><b>Электричество</b><span>200 кВА, подстанция в квартале</span></div></div><div class="feat">${ico('drop')}<div><b>Вода</b><span>оператор Etihad WE</span></div></div><div class="feat">${ico('road')}<div><b>Дороги в квартале</b><span>21–24 м шириной</span></div></div><div class="feat">${ico('flame')}<div><b>Газ</b><span>подведён к локации</span></div></div>`;
+const FEATS=`<div class="feat">${ico('bolt')}<div><b>Power</b><span>200 kVA, substation in the block</span></div></div><div class="feat">${ico('drop')}<div><b>Water</b><span>Etihad WE utility</span></div></div><div class="feat">${ico('road')}<div><b>Internal roads</b><span>21–24 m wide</span></div></div><div class="feat">${ico('flame')}<div><b>Gas</b><span>connected to the location</span></div></div>`;
 
 /* фильтр площади: круглые числа в выбранных единицах */
 let AQraw=[0,0], chipUnit=null;
@@ -1018,14 +1018,93 @@ function setAreaChips(){
   document.querySelector('[data-area="l"]').textContent=L('от ','')+fa(b)+u+L('',' +');
   chipUnit=st.unit;
 }
+/* Оффер на землю (Al Rasikhoon, условия от 09.12.2026): cash или рассрочка, без стройки и аренды. Комиссия брокеров в оффер не попадает. */
+const LG=document.documentElement.lang;
+const T3=(ru,en,ar)=>LG==='ar'?ar:LG==='en'?en:ru;
+const FTSQ=10.7639, rnd=x=>Math.round(x/1000)*1000;
+const BULK={basatin:[.35,.38],bataeh:[.15,.25]};
+const PLANS={
+  arqoub:[{m:30,down:0,d:.05},{m:18,down:.25,d:.075}],
+  basatin:[{m:18,down:.35,d:.175},{m:12,down:0,d:.10}],
+  bataeh:[{m:36,down:0,d:.05},{m:60,down:.25,d:.05}],
+  sajaamodel:[{m:18,down:.20,d:.05}],
+  sajaar4:[{m:18,down:.20,d:.05}],
+  sajaaline:[{m:6,down:.30,d:0}]
+};
+const CASHD={sajaamodel:.15,sajaar4:.15,sajaaline:0};
+function offerTerms(p,bulk){
+  const k=PRJ.key, base=p.price, ft=p.area*FTSQ;
+  if(!base||!p.area) return null;
+  if(SPEC[k]){
+    const r=SPEC[k], cash=rnd(ft*r);
+    return {base,cash,cashD:1-cash/base,cashNote:T3('оплата в течение 3 месяцев','payment within 3 months','الدفع خلال 3 أشهر'),
+      plans:[{minM:4,m:36,down:.2,price:n=>rnd(ft*(r+n-3)),note:T3('+1 AED за фут² в месяц с 4-го месяца','+1 AED per sq ft for every month from the 4th','+1 درهم لكل قدم² شهرياً من الشهر الرابع')}]};
+  }
+  let cd;
+  if(k==='arqoub') cd=p.cat==='ind'||p.cat==='comoff'?.10:.15;
+  else if(BULK[k]) cd=BULK[k][bulk?1:0];
+  else cd=CASHD[k]??0;
+  const pl=(k==='arqoub'&&p.cat==='comoff')?[{m:18,down:.20,d:.05}]:PLANS[k]||[];
+  return {base,cash:rnd(base*(1-cd)),cashD:cd,cashNote:'',plans:pl.map(x=>({minM:1,m:x.m,down:x.down,price:()=>rnd(base*(1-x.d)),disc:x.d,note:k==='sajaaline'?T3('аренда идёт с даты первого взноса (при завершении сделки)','rent return starts from the down payment date (subject to deal completion)','العائد الإيجاري يبدأ من تاريخ الدفعة الأولى (بشرط إتمام الصفقة)'):''}))};
+}
+const OF={p:null,mode:'cash',pi:0,m:0,bulk:false};
+function offerCalc(){
+  const t=offerTerms(OF.p,OF.bulk); if(!t) return null;
+  const pl=t.plans[OF.pi]||t.plans[0], months=Math.min(Math.max(OF.m||pl?.m||0,pl?.minM||1),pl?.m||1);
+  const lp=t.plans.length?t.plans.reduce((a,x)=>x.m>a.m?x:a,t.plans[0]):null, ref=lp?lp.price(lp.m):null;
+  const out={t,pl,months,ref,lp};
+  if(OF.mode==='inst'&&pl){ out.price=pl.price(months); out.down=Math.round(out.price*pl.down); out.monthly=Math.round((out.price-out.down)/months); }
+  else out.price=t.cash;
+  return out;
+}
+function openOffer(p){
+  OF.p=p; OF.mode='cash'; OF.pi=0; OF.m=0; OF.bulk=(st.cart.length>=10);
+  OF.opener=document.activeElement; $('ofm').hidden=false; paintOffer(); $('ofmX').focus();
+}
+function instDyn(c){ const p=OF.p, pl=c.pl; return `<div class="ofm-big num">${money(c.price)}</div><div class="psub num">${perArea(c.price,p.area)}</div>
+    <table class="ofm-tab"><tr><td>${T3('Первый взнос','Down payment','الدفعة الأولى')} (${Math.round(pl.down*100)}%)</td><td class="num">${money(c.down)}</td></tr><tr><td>${T3('Ежемесячно','Monthly','شهرياً')} × ${c.months}</td><td class="num">${money(c.monthly)}</td></tr></table>`; }
+function closeOffer(){ $('ofm').hidden=true; if(OF.opener&&OF.opener.focus) OF.opener.focus(); }
+function paintOffer(){
+  const p=OF.p, c=offerCalc(), b=$('ofmBody'), go=$('ofmGo');
+  $('ofmT').textContent=T3('Оффер на участок ','Offer for plot ','عرض القطعة ')+p.id+' · '+PRJ.name;
+  go.textContent=T3('Скачать оффер','Download offer','تحميل العرض');
+  if(!c||p.sold){ b.innerHTML=`<p>${p.sold?T3('Участок продан.','This plot is sold.','القطعة مباعة.'):T3('Цена по запросу, оффер сформируем по заявке.','Price on request. Send an enquiry and we will prepare the offer.','السعر عند الطلب.')}</p>`; go.disabled=true; return; }
+  go.disabled=false;
+  const {t,pl,months}=c, hasInst=t.plans.length>0;
+  let h=`<div class="ofm-seg"><button type="button" data-om="cash" aria-pressed="${OF.mode==='cash'}">${T3('Полная оплата','Full cash','دفع كامل')}</button>${hasInst?`<button type="button" data-om="inst" aria-pressed="${OF.mode==='inst'}">${T3('Рассрочка','Installment','تقسيط')}</button>`:''}</div>`;
+  if(BULK[PRJ.key]) h+=`<div class="ofm-lab">${T3('Количество участков','Number of plots','عدد القطع')}</div><div class="ofm-seg"><button type="button" data-ob="0" aria-pressed="${!OF.bulk}">1–9</button><button type="button" data-ob="1" aria-pressed="${OF.bulk}">10+</button></div>`;
+  if(OF.mode==='cash'){
+    h+=`<div class="ofm-lab">${T3('Цена при полной оплате','Full cash price','سعر الدفع الكامل')}</div><div class="ofm-big num">${money(t.cash)}</div><div class="psub num">${perArea(t.cash,p.area)}</div>`;
+    if(t.cashNote) h+=`<div class="ofm-note">${t.cashNote}</div>`;
+    if(c.ref&&c.ref>t.cash){ const lp=c.lp; h+=`<div class="ofm-save">${T3(`Экономия ${nf1.format((1-t.cash/c.ref)*100)}% (${money(c.ref-t.cash)}) против рассрочки на ${lp.m} мес.`,`You save ${nf1.format((1-t.cash/c.ref)*100)}% (${money(c.ref-t.cash)}) vs the ${lp.m}-month installment`,`وفّر ${nf1.format((1-t.cash/c.ref)*100)}% (${money(c.ref-t.cash)}) مقارنة بالتقسيط لمدة ${lp.m} شهراً`)}</div>`; }
+  }else{
+    if(t.plans.length>1) h+=`<div class="ofm-lab">${T3('Условия','Plan','الخطة')}</div><div class="ofm-seg" style="flex-wrap:wrap">${t.plans.map((x,i)=>`<button type="button" data-op="${i}" aria-pressed="${i===OF.pi}">${x.m} ${T3('мес.','mo','شهر')} · ${Math.round(x.down*100)}% ${T3('взнос','down','دفعة أولى')}</button>`).join('')}</div>`;
+    if(pl.minM<pl.m) h+=`<div class="ofm-lab">${T3('Срок','Term','المدة')}: <b id="ofmTerm">${months} ${T3('мес.','months','شهر')}</b></div><input type="range" id="ofmM" min="${pl.minM}" max="${pl.m}" value="${months}">`;
+    else h+=`<div class="ofm-lab">${T3('Срок','Term','المدة')}: <b>${months} ${T3('мес.','months','شهر')}</b></div>`;
+    h+=`<div id="ofmDyn">${instDyn(c)}</div>`;
+    if(pl.note) h+=`<div class="ofm-note">${pl.note}</div>`;
+  }
+  b.innerHTML=h;
+}
+document.addEventListener('click',e=>{
+  if(e.target.closest('#ofmX')||e.target.id==='ofm'){ closeOffer(); return; }
+  const m=e.target.closest('[data-om]'), bb=e.target.closest('[data-ob]'), op=e.target.closest('[data-op]');
+  if(m){ OF.mode=m.dataset.om; paintOffer(); } else if(bb){ OF.bulk=bb.dataset.ob==='1'; paintOffer(); } else if(op){ OF.pi=+op.dataset.op; OF.m=0; paintOffer(); }
+});
+document.addEventListener('input',e=>{ if(e.target.id==='ofmM'){ OF.m=+e.target.value; const c=offerCalc(); $('ofmTerm').textContent=c.months+' '+T3('мес.','months','شهر'); $('ofmDyn').innerHTML=instDyn(c); } });
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&!$('ofm').hidden) closeOffer(); });
+$('ofmGo').onclick=()=>{ const c=offerCalc(); if(c){ $('ofm').hidden=true; printOffer(OF.p,c); } };
 /* предложение в PDF: печать страницы с одним участком, «Сохранить как PDF» */
-function printOffer(p){
-  const e=econ(p), ind=PRJ.kind==='ind', d=new Date().toLocaleDateString(LANG==='en'?'en-GB':'ru-RU');
-  const rows=[[L('Локация','Location'),PRJ.name],[L('Участок','Plot'),p.id],[L('Площадь','Area'),area(p.area)],[L('Цена','Price'),money(eff(p))],[L('Цена за','Price per')+(st.unit==='m'?' м²':' sq ft'),perArea(eff(p),p.area).replace(/ (за|per) .*/,'')],[L('Назначение','Use'),(purpOf(p).length?purpOf(p):PRJ.purps).map(pl).join(', ')],[L('Электричество','Power'),L('200 кВА, больше за доплату','200 kVA, more for a fee')],[L('Право собственности','Ownership'),'Freehold']];
-  if(ind) rows.push([L('Стройка склада под ключ','Turnkey warehouse'),'≈ '+money(e.b.total)],[L('Аренда в год','Rent per year'),'≈ '+money(e.income)],[L('Доходность в год*','Yearly return*'),pct(e.roi)],[L('Окупаемость','Payback'),years(e.payback)]);
-  $('printOffer').innerHTML=`<h1>${L('Предложение по участку','Plot offer')} ${p.id}</h1><div>${PRJ.name} · ${L('Шарджа, ОАЭ','Sharjah, UAE')} · ${d}</div><img src="ph_${PRJ.key}.jpg" alt=""><div class="pr">${money(eff(p))}</div>${specP(p)?`<div>${TP[0]}</div>`:''}<table>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}</table>
-    <p class="dc">* ${L('Расчёт по сегодняшним ценам, без роста аренды и стоимости земли. Реальные цифры могут быть выше или ниже. Предложение не является офертой.','Based on today’s prices, without rent indexation or land value growth. Actual figures may be higher or lower. Not a binding offer.')}</p>
-    <div class="ct"><b>${L('Контакты','Contacts')}</b><br>WhatsApp / ${L('телефон','phone')}: +971 55 872 2035<br>Telegram: t.me/investgcc</div>`;
+function printOffer(p,c){
+  const t=c.t, d=new Date().toLocaleDateString(LG==='ar'?'ar-AE':LG==='en'?'en-GB':'ru-RU'), inst=OF.mode==='inst';
+  const per=perArea(c.price,p.area).replace(/ (за|per) .*/,'');
+  const rows=[[T3('Локация','Location','الموقع'),PRJ.name],[T3('Участок','Plot','القطعة'),p.id],[T3('Площадь','Area','المساحة'),area(p.area)],[T3('Цена по генплану','Master plan price','سعر المخطط العام'),money(t.base)]];
+  if(inst){ rows.push([T3('Оплата','Payment','الدفع'),T3('Рассрочка, ','Installment, ','تقسيط، ')+c.months+T3(' мес.',' months',' شهر')],[T3('Цена в рассрочку','Installment price','سعر التقسيط'),money(c.price)],[T3('Первый взнос','Down payment','الدفعة الأولى')+' ('+Math.round(c.pl.down*100)+'%)',money(c.down)],[T3('Ежемесячный платёж','Monthly payment','الدفعة الشهرية')+' × '+c.months,money(c.monthly)]); }
+  else { rows.push([T3('Оплата','Payment','الدفع'),T3('Полная оплата','Full cash','دفع كامل')+(t.cashNote?' ('+t.cashNote+')':'')],[T3('Цена при полной оплате','Full cash price','سعر الدفع الكامل'),money(c.price)]); if(c.ref&&c.ref>t.cash) rows.push([T3('Экономия против рассрочки','Saving vs longest installment','التوفير مقابل التقسيط'),nf1.format((1-t.cash/c.ref)*100)+'% ('+money(c.ref-t.cash)+')']); }
+  rows.push([T3('Цена за','Price per','السعر لكل')+(st.unit==='m'?T3(' м²',' m²',' م²'):T3(' фут²',' sq ft',' قدم²')),per],[T3('Назначение','Use','الاستخدام'),(purpOf(p).length?purpOf(p):PRJ.purps).map(pl).join(', ')],[T3('Электричество','Power','الكهرباء'),T3('200 кВА, больше за доплату','200 kVA, more for a fee','200 كيلوفولت أمبير، والمزيد برسوم إضافية')],[T3('Право собственности','Ownership','الملكية'),T3('Freehold','Freehold','تملّك حر')]);
+  $('printOffer').innerHTML=`<h1>${T3('Предложение по участку','Plot offer','عرض القطعة')} ${p.id}</h1><div>${PRJ.name} · ${T3('Шарджа, ОАЭ','Sharjah, UAE','الشارقة، الإمارات')} · ${d}</div><img src="ph_${PRJ.key}.jpg" alt=""><div class="pr">${money(c.price)}</div><table>${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}</table>
+    <p class="dc">${T3('Предложение действует на дату формирования, зависит от наличия участка и подтверждается при заключении сделки. Не является публичной офертой.','This offer is valid on the date shown, subject to availability and confirmed on signing. It is not a binding public offer.','العرض ساري بتاريخ إصداره، ويخضع لتوفر القطعة ويُؤكَّد عند توقيع الصفقة. وليس عرضاً ملزماً.')}${c.pl&&c.pl.note&&inst&&PRJ.key==='sajaaline'?' '+c.pl.note+'.':''}</p>
+    <div class="ct"><b>${T3('Контакты','Contacts','التواصل')}</b><br>WhatsApp / ${T3('телефон','phone','الهاتف')}: +971 55 872 2035<br>Telegram: t.me/investgcc</div>`;
   setTimeout(()=>window.print(),300);
 }
 
@@ -1064,7 +1143,7 @@ function renderLogi(){
   $('lmFrom').textContent=PRJ.name;
 }
 /* локация на спутниковой карте Google */
-const LOC={qasimiya3:['Al Qasimia City, Al Madam, Sharjah',L('Аль-Касимия Сити, район Аль-Мадам, Шарджа. Рядом трассы на Дубай и Хатту','Al Qasimia, Sharjah, near the road to Dubai')],
+const LOC={qasimiya3:['Al Qasimia City, Al Madam, Sharjah',L('Шарджа, район Аль-Касимия, рядом с трассой на Дубай','Al Qasimia City, Al Madam, Sharjah. Near the Dubai and Hatta roads')],
  qasimiya1:['Al Qasimia City, Al Madam, Sharjah',L('Аль-Касимия Сити, Аль-Мадам, между Al Madam Road и трассой Dubai–Hatta','Al Qasimia City, Al Madam, between Al Madam Road and the Dubai–Hatta road')],
  qasimiya2:['Al Qasimia City, Al Madam, Sharjah',L('Аль-Касимия Сити, Аль-Мадам, у Al Qasimia Road','Al Qasimia City, Al Madam, on Al Qasimia Road')],
  sajaaline:["Al Saja'a Industrial Oasis, Sharjah",L('Шарджа, промзона Аль-Саджа','Al Saja’a industrial area, Sharjah')],
@@ -1101,7 +1180,7 @@ function loadProject(key){
   drawMap(); showLoc();
   const s=(FREEP.find(p=>p.area===modeA)||FREEP[0]||PLOTS[0]);
   const fit=vp.clientWidth/(vp.clientHeight*VB.w/VB.h); const z=Math.max(1,fit)*(PRJ.kind==='res'||PLOTS.length>500?2.4:1); setZoom(z,false);
-  pick(s.id); renderIntro(); requestAnimationFrame(()=>centerOn(BY[s.id],false));
+  pick(s.id,true); renderIntro(); requestAnimationFrame(()=>centerOn(BY[s.id],false));
 }
 const ORDER=['qasimiya1','qasimiya2','qasimiya3','sajaaline','sajaamodel','sajaar4','arqoub','basatin','bataeh']; PROJECTS.sort((a,b)=>ORDER.indexOf(a.key)-ORDER.indexOf(b.key));
 
@@ -1126,7 +1205,7 @@ function labelPrice(){ if(!PQ) return;
 function updFound(){ const n=FREE.filter(fitOk).length; $('found').innerHTML=L(`Найдено <b>${n}</b> ${pl3(n,'свободный участок','свободных участка','свободных участков')}`,`<b>${n}</b> available plots found`); labelPrice(); }
 function refocus(){ const cur=BY[st.sel]; if(cur&&fitOk(cur)) return;
   const c=FREE.filter(fitOk).sort((a,b)=>cur?Math.hypot(a.cx-cur.cx,a.cy-cur.cy)-Math.hypot(b.cx-cur.cx,b.cy-cur.cy):0)[0];
-  if(c){ pick(c.id); requestAnimationFrame(()=>centerOn(c)); } }
+  if(c){ pick(c.id,true); requestAnimationFrame(()=>centerOn(c)); } }
 document.addEventListener('click',e=>{
   const pb=e.target.closest('[data-price]');
   if(pb){ st.price=pb.dataset.price; document.querySelectorAll('[data-price]').forEach(x=>x.setAttribute('aria-pressed',x===pb)); paint(); }
@@ -1173,7 +1252,7 @@ document.addEventListener('click',e=>{const c=e.target.closest('[data-purp]'); i
 const v=id=>+$(id).value;
 function build(p){
   const ground=p.area*v('cov')/100, mezz=$('mz').checked?ground*v('mzp')/100:0, bua=ground+mezz, buaFt=bua*FT, per=4*Math.sqrt(p.area)*1.036;
-  const rows=[['Склад высотой 13 м',buaFt*v('rate'),'площадь '+area(bua)],['Забор по периметру',per*650,nf1.format(per)+' м'],['Подключение электричества',90000,'200 кВА'],['Насосы пожаротушения',130000,'300 GPM']];
+  const rows=[['13 m warehouse',buaFt*v('rate'),'built-up area '+area(bua)],['Perimeter wall',per*650,nf1.format(per)+' m'],['Power connection',90000,'200 kVA'],['Fire pumps',130000,'300 GPM']];
   const constr=rows.reduce((s,r)=>s+r[1],0), gov=12500, cons=constr*.02;
   return {ground,mezz,bua,buaFt,rows,constr,gov,cons,total:constr+gov+cons};
 }
@@ -1184,34 +1263,34 @@ let minP=0, minA=0, maxA=0, modeA=0, byArea=[];
 function render(){
   if(chipUnit&&chipUnit!==st.unit){ setAreaChips(); paint(); }
   const fp=FREE.length/PLOTS.length*100, mp=minP;
-  $('planStats').innerHTML=`<div><span class="k">Цена участка</span><b>от ${short(minP)}</b><span class="s">за участок ${area(window.__CH?.area||0)}, ≈ ${perArea(minP,window.__CH?.area||0)}</span></div>
-    <div><span class="k">Площадь участков</span><b>${nf.format(minA)}-${nf.format(maxA)}<small>м²</small></b></div>
-    <div><span class="k">Уже продано</span><b>${100-Math.round(fp)}%</b><div class="bar"><i style="width:${100-fp}%;background:#B8BEC5"></i><i style="width:${fp}%;background:var(--green-2)"></i></div></div>`;
+  $('planStats').innerHTML=`<div><span class="k">Plot price</span><b>from ${short(minP)}</b><span class="s">for a ${area(window.__CH?.area||0)}, ≈ ${perArea(minP,window.__CH?.area||0)}</span></div>
+    <div><span class="k">Plot sizes</span><b>${nf.format(minA)}-${nf.format(maxA)}<small>m²</small></b></div>
+    <div><span class="k">Already sold</span><b>${100-Math.round(fp)}%</b><div class="bar"><i style="width:${100-fp}%;background:#B8BEC5"></i><i style="width:${fp}%;background:var(--green-2)"></i></div></div>`;
   const p=BY[st.sel]; if(!p) return;
   const e=econ(p), b=e.b;
   $('card').innerHTML=`
-    <div class="chead ${p.sold?'sold':''}"><div class="row1"><span class="lab">Участок</span><span class="pill ${p.sold?'sold':''}"><i></i>${p.st===0?'Свободен':catLabel(p.st===1?'sold':p.cat)}</span></div><div class="pno num">${p.id}</div></div>
+    <div class="chead ${p.sold?'sold':''}"><div class="row1"><span class="lab">Plot</span><span class="pill ${p.sold?'sold':''}"><i></i>${p.st===0?'Available':catLabel(p.st===1?'sold':p.cat)}</span></div><div class="pno num">${p.id}</div></div>
     <div class="cbody">
     <div>${specP(p)?`<div class="pprice num">${money(specP(p))}</div><div class="psub num">${TP[0]} · ${perArea(specP(p),p.area)}</div>`:`<div class="pprice num">${money(p.price)}</div><div class="psub num">${perArea(p.price,p.area)}${st.cur==='AED'?' · $'+nf.format(p.price/USD):''}</div>`}</div>
-    <dl class="kv num"><dt>Площадь</dt><dd>${area(p.area)}</dd></dl>
-    <div class="purps"><span>Можно строить</span><ul>${(purpOf(p).length?purpOf(p):PRJ.purps).map(k=>`<li>${pic(k)}${pl(k)}</li>`).join('')}</ul></div>
+    <dl class="kv num"><dt>Area</dt><dd>${area(p.area)}</dd></dl>
+    <div class="purps"><span>You can build</span><ul>${(purpOf(p).length?purpOf(p):PRJ.purps).map(k=>`<li>${pic(k)}${pl(k)}</li>`).join('')}</ul></div>
     <div class="feats">${FEATS}</div>
-    <div class="actions"><div class="two"><button class="mini-btn" id="add-plot" ${p.sold?'disabled':''}>${st.cart.includes(PRJ.name+' '+p.id)?'✓ В заявке':'+ Добавить в заявку'}</button><button class="mini-btn" id="pdf-plot">Скачать PDF</button></div><button class="btn green" id="go-build" ${p.sold?'disabled':''}>${PRJ.kind==='ind'?'Посчитать доходность':L('Цена и оплата участка','Price and payment')}</button><button class="btn cta" id="go-lead" ${p.sold?'disabled':''}>Оставить заявку</button></div></div>`;
+    <div class="actions"><div class="two"><button class="mini-btn" id="add-plot" ${p.sold?'disabled':''}>${st.cart.includes(PRJ.name+' '+p.id)?'✓ Added':'+ Add to enquiry'}</button><button class="mini-btn" id="pdf-plot">Download offer</button></div><button class="btn green" id="go-build" ${p.sold?'disabled':''}>${PRJ.kind==='ind'?'Calculate returns':L('Цена и оплата участка','Price and payment')}</button><button class="btn cta" id="go-lead" ${p.sold?'disabled':''}>Enquire about this plot</button></div></div>`;
   $('go-build').onclick=()=>{document.body.classList.add('show-calc'); go('#offer');};
   $('add-plot').onclick=()=>{ const k=PRJ.name+' '+p.id; st.cart=st.cart.includes(k)?st.cart.filter(x=>x!==k):[...st.cart,k]; render(); };
-  $('pdf-plot').onclick=()=>printOffer(p);
+  $('pdf-plot').onclick=()=>openOffer(p);
   $('go-lead').onclick=()=>{go('#lead'); setTimeout(()=>$('l-name').focus({preventScroll:true}),900)};
-  $('offerTitle').innerHTML=`Расчёт по участку <em>${p.id}</em>`;
+  $('offerTitle').innerHTML=`Plot <em>${p.id}</em> returns`;
   renderStory(p,e); renderRes(p);
   $('cov-o').textContent=v('cov')+'% · '+area(b.ground); $('mzp-o').textContent=v('mzp')+'% · '+area(b.mezz);
   $('rate-o').textContent=st.cur==='AED'?v('rate')+' AED':'$'+nf1.format(v('rate')/USD); $('mz-f').hidden=!$('mz').checked;
-  $('build-t').innerHTML=b.rows.map(r=>row(r[0],money(r[1]),r[2])).join('')+row('Госпошлины',money(b.gov))+row('Работа консультанта','≈ '+money(b.cons),'2% от стройки')+row('Стройка под ключ',money(b.total),'','total');
-  $('rent-o').textContent=st.cur==='AED'?v('rent')+' AED':'$'+nf1.format(v('rent')/USD); $('occ-o').textContent=v('occ')+'% времени'; $('exp-o').textContent=v('exp')+'% дохода';
-  $('rent-t').innerHTML=row('Площадь, которую сдаёте',area(b.bua),'склад и офис')+row('Аренда в год, если сдан всегда',money(b.buaFt*v('rent')))+row('Минус простой и расходы',money(b.buaFt*v('rent')-e.income))+row('Чистый доход в год',money(e.income),'','total')+row('Чистый доход в месяц',money(e.income/12));
+  $('build-t').innerHTML=b.rows.map(r=>row(r[0],money(r[1]),r[2])).join('')+row('Government fees',money(b.gov))+row('Consultant fees','≈ '+money(b.cons),'2% of construction')+row('Turnkey build total',money(b.total),'','total');
+  $('rent-o').textContent=st.cur==='AED'?v('rent')+' AED':'$'+nf1.format(v('rent')/USD); $('occ-o').textContent=v('occ')+'% of the year'; $('exp-o').textContent=v('exp')+'% of income';
+  $('rent-t').innerHTML=row('Leasable area',area(b.bua),'warehouse and office')+row('Rent per year at 100% occupancy',money(b.buaFt*v('rent')))+row('Less vacancy and running costs',money(b.buaFt*v('rent')-e.income))+row('Net income per year',money(e.income),'','total')+row('Net income per month',money(e.income/12));
   $('l-plot').value=(st.cart.length?st.cart:[`${PRJ.name} ${p.id}`]).map(k=>{return k.replace(/ (\d+)$/,' № $1');}).join(', ')+(st.cart.length>1?` (${st.cart.length})`:'');
   document.querySelectorAll('input[type=range]').forEach(fill);
 }
-function pick(id){ st.sel=id; paint(); render(); try{history.replaceState(null,'','#'+PRJ.key+'-'+id)}catch(e){} }
+function pick(id,quiet){ st.sel=id; paint(); render(); try{ if(!quiet) history.replaceState(null,'','#'+PRJ.key+'-'+id); else if(/^#[a-z0-9]+-\d+$/.test(location.hash)) history.replaceState(null,'',location.pathname+location.search); }catch(e){} }
 ['cov','mzp','rate','rent','occ','exp','mz'].forEach(id=>$(id).addEventListener('input',render));
 /* переключатели вместо ползунков */
 document.querySelectorAll('[data-b]').forEach(b=>b.onclick=()=>{ $('mz').checked=b.dataset.b==='of'; render(); });
@@ -1229,13 +1308,13 @@ const ARROW='<div class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill
 function renderStory(p,e){
   const b=e.b;
   document.querySelectorAll('[data-b]').forEach(x=>x.setAttribute('aria-pressed',(x.dataset.b==='of')===$('mz').checked));
-  document.querySelectorAll('[data-r]').forEach(x=>{ x.setAttribute('aria-pressed',+x.dataset.r===v('rent')); x.querySelector('small').textContent=(st.cur==='AED'?x.dataset.r+' AED':'$'+nf1.format(x.dataset.r/USD))+' за фут² в год'; });
-  $('offerTitle').innerHTML=`Участок <em>${p.id}</em>: вложения и доход`;
+  document.querySelectorAll('[data-r]').forEach(x=>{ x.setAttribute('aria-pressed',+x.dataset.r===v('rent')); x.querySelector('small').textContent=(st.cur==='AED'?x.dataset.r+' AED':'$'+nf1.format(x.dataset.r/USD))+' per sq ft / year'; });
+  $('offerTitle').innerHTML=`Plot <em>${p.id}</em>: investment and income`;
   $('story').innerHTML=
-    `<article class="frame"><img src="story_plot.jpg" alt="Пустой участок"><div class="fb"><span class="t"><i>1</i>Покупаете участок</span><b class="num">${short(p.price)}</b><small>${area(p.area)}, свободен</small></div></article>`+ARROW+
-    `<article class="frame"><img src="story_build.jpg" alt="Готовый склад"><div class="fb"><span class="t"><i>2</i>Строите склад под ключ</span><b class="num">${short(b.total)}</b><small>${$('mz').checked?'склад и офис':'склад'}, ${area(b.bua)}</small></div></article>`+ARROW+
-    `<article class="frame"><img src="story_rent.jpg" alt="Склад сдан в аренду"><div class="fb"><span class="t"><i>3</i>Сдаёте в аренду</span><b class="num plus">+${short(e.income)}</b><small>в год, это ${short(e.income/12)} в месяц</small></div></article>`;
-  $('verdict').innerHTML=`<div class="v"><span>Всего вложений</span><b>${short(e.invest)}</b></div><div class="sep"></div><div class="v"><span>Вернутся за</span><b>${years(e.payback)}</b></div><div class="sep"></div><div class="v"><span>Доход в год*</span><b>${pct(e.roi)}</b></div><button class="btn cta" id="res-lead">Заявка на участок ${p.id}</button>`;
+    `<article class="frame"><img src="story_plot.jpg" alt="Empty plot"><div class="fb"><span class="t"><i>1</i>You buy the plot</span><b class="num">${short(p.price)}</b><small>${area(p.area)}, available</small></div></article>`+ARROW+
+    `<article class="frame"><img src="story_build.jpg" alt="Finished warehouse"><div class="fb"><span class="t"><i>2</i>You build a turnkey warehouse</span><b class="num">${short(b.total)}</b><small>${$('mz').checked?'warehouse and office':'warehouse'}, ${area(b.bua)}</small></div></article>`+ARROW+
+    `<article class="frame"><img src="story_rent.jpg" alt="Leased warehouse"><div class="fb"><span class="t"><i>3</i>You lease it out</span><b class="num plus">+${short(e.income)}</b><small>per year, that is ${short(e.income/12)} a month</small></div></article>`;
+  $('verdict').innerHTML=`<div class="v"><span>Total investment</span><b>${short(e.invest)}</b></div><div class="sep"></div><div class="v"><span>Payback</span><b>${years(e.payback)}</b></div><div class="sep"></div><div class="v"><span>Yearly return*</span><b>${pct(e.roi)}</b></div><button class="btn cta" id="res-lead">Enquire about plot ${p.id}</button>`;
   $('res-lead').onclick=()=>{go('#lead'); setTimeout(()=>$('l-name').focus({preventScroll:true}),900)};
 }
 let lastE=null;
@@ -1247,36 +1326,36 @@ function drawChart(e){
   let s='';
   for(let i=1;i<=N;i++){ const cum=e.income*i, x=L+(i-1)*bw+bw*.14, w=bw*.72, back=cum<=e.invest;
     s+=`<rect x="${x}" y="${y(cum)}" width="${w}" height="${H-B-y(cum)}" rx="3" fill="${back?'#9FDDB9':'var(--green)'}"/>`;
-    if(i===1||i%5===0) s+=`<text x="${x+w/2}" y="${H-12}" text-anchor="middle">${i} г.</text>`; }
+    if(i===1||i%5===0) s+=`<text x="${x+w/2}" y="${H-12}" text-anchor="middle">Yr ${i}</text>`; }
   const yi=y(e.invest), py=Math.ceil(e.payback), px=L+(py-1)*bw+bw/2;
   s+=`<line x1="${L}" x2="${W-R}" y1="${yi}" y2="${yi}" stroke="var(--red)" stroke-width="2" stroke-dasharray="7 6"/>`;
-  s+=`<text x="${L}" y="${yi-10}" class="mk">Вложения ${short(e.invest)}</text>`;
+  s+=`<text x="${L}" y="${yi-10}" class="mk">Investment ${short(e.invest)}</text>`;
   if(py<=N) s+=`<circle cx="${px}" cy="${yi}" r="7" fill="#fff" stroke="var(--ink)" stroke-width="3"/>`;
   $('chart').innerHTML=s;
   const prof=e.income*N-e.invest;
-  $('chartNote').innerHTML=`Аренда вернёт вложения примерно на <b>${py}-й год</b>. За ${N} лет она принесёт ${short(e.income*N)}, из них <b>${short(prof)} чистой прибыли</b>.`;
+  $('chartNote').innerHTML=`Rent pays back the investment in about <b>year ${py}</b>. Over ${N} years it brings in ${short(e.income*N)}, of which <b>${short(prof)} is net profit</b>.`;
 }
 (function(){const fv=$('fv'),v=$('fvV'); try{if(sessionStorage.getItem('fvx'))fv.hidden=true}catch(e){}
   fv.addEventListener('click',e=>{ if(e.target.id==='fvX'){ e.stopPropagation(); fv.hidden=true; v.pause(); try{sessionStorage.setItem('fvx',1)}catch(_){} return;} if(!fv.classList.contains('big')){ fv.classList.add('big'); v.muted=false; v.currentTime=0; v.controls=true; v.play(); }});})();
 $('thxX').onclick=()=>$('thx').hidden=true; $('thx').addEventListener('click',e=>{if(e.target.id==='thx')$('thx').hidden=true});
 $('lead-f').addEventListener('submit',e=>{e.preventDefault(); const f=e.currentTarget; f.querySelector('.ok')?.remove(); const d=document.createElement('div'); d.className='ok';
   fetch('https://al-qasimiya-3.netlify.app/',{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
-   .then(r=>{ if(r.type!=='opaque'&&!r.ok) throw 0; $('thxT').textContent=`Спасибо, ${$('l-name').value.trim()}! Заявка принята`; $('thx').hidden=false; d.textContent=`Спасибо, ${$('l-name').value.trim()}! Заявка по участку ${st.sel} принята. Менеджер свяжется в течение дня.`; f.reset(); render(); })
-   .catch(()=>{ d.textContent='Не получилось отправить. Проверьте интернет и попробуйте ещё раз.'; }).finally(()=>f.append(d));});
+   .then(r=>{ if(r.type!=='opaque'&&!r.ok) throw 0; $('thxT').textContent=`Thank you, ${$('l-name').value.trim()}! Enquiry received`; $('thx').hidden=false; d.textContent=`Thank you, ${$('l-name').value.trim()}! Your enquiry about plot ${st.sel} has been received. A manager will contact you within a day.`; f.reset(); render(); })
+   .catch(()=>{ d.textContent='Could not send. Check your connection and try again.'; }).finally(()=>f.append(d));});
 
 /* лента, шаги, типовые участки */
 function renderTicker(){
   const step=Math.max(1,Math.floor(FREEP.length/24)); const list=FREEP.filter((p,i)=>i%step===0).slice(0,24);
-  const html=list.map(p=>`<button data-go="${p.id}"><b>№ ${p.id}</b><span>${nf.format(p.area)} м²</span>${short(p.price)}</button>`).join('');
+  const html=list.map(p=>`<button data-go="${p.id}"><b>Plot ${p.id}</b><span>${nf.format(p.area)} m²</span>${short(p.price)}</button>`).join('');
   $('tk').innerHTML=html+html;
 }
 if($('tk')) $('tk').addEventListener('click',e=>{const b=e.target.closest('[data-go]'); if(b){pick(b.dataset.go); go('#plan'); setTimeout(()=>centerOn(BY[b.dataset.go]),400)}});
 let TYPES=[];
 function renderTypes(){
   if(PRJ.kind!=='ind'||!TYPES.length) return;
-  $('types').innerHTML=TYPES.map(([p,img])=>{const e=econ(p); return `<article class="tcard"><div class="ph"><img src="${img}" alt=""><span class="tag">${nf.format(p.area)} м² · № ${p.id}</span><div class="yield num"><b>${pct(e.roi)}</b><span>в год от аренды</span></div></div>
-    <div class="kp num"><div><span>Участок</span><b>${short(p.price)}</b></div><div><span>Стройка под ключ</span><b>${short(e.b.total)}</b></div><div><span>Окупаемость</span><b>${years(e.payback)}</b></div></div>
-    <button class="btn outline" data-go="${p.id}">Показать на генплане</button></article>`}).join('');
+  $('types').innerHTML=TYPES.map(([p,img])=>{const e=econ(p); return `<article class="tcard"><div class="ph"><img src="${img}" alt=""><span class="tag">${nf.format(p.area)} m² · Plot ${p.id}</span><div class="yield num"><b>${pct(e.roi)}</b><span>yearly rental return</span></div></div>
+    <div class="kp num"><div><span>Plot</span><b>${short(p.price)}</b></div><div><span>Turnkey build</span><b>${short(e.b.total)}</b></div><div><span>Payback</span><b>${years(e.payback)}</b></div></div>
+    <button class="btn outline" data-go="${p.id}">Show on the master plan</button></article>`}).join('');
 }
 $('types').addEventListener('click',e=>{const b=e.target.closest('[data-go]'); if(b){pick(b.dataset.go); go('#plan'); setTimeout(()=>centerOn(BY[b.dataset.go]),400)}});
 function renderIntro(){
@@ -1291,9 +1370,9 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',
 
 /* инфраструктура: вкладки сами листаются каждые 7 секунд, пока посетитель не нажмёт */
 const INF=[
- {h:'Свет, вода и газ к каждому участку',p:'Вода и электричество от оператора Etihad WE. Подстанции стоят внутри кварталов, кабели и трубы идут вдоль дорог.',li:[['Электричество','200 кВА, больше за доплату'],['Вода и пожаротушение','насосы 300 GPM'],['Газ','подведён к локации']]},
- {h:'Склад 13 м с офисом внутри',p:'Разрешены склады с офисами на втором ярусе и жильё для персонала. Производство и шоурумы - не на всех участках, смотрите «Можно строить» у участка. Стройку можно заказать под ключ.',li:[['Высота склада','13 м, ещё +2 м за доплату'],['Застройка','около 70% участка'],['Стройка под ключ','см. расчёт выше']]},
- {h:'Рядом трассы и порты',p:'Расстояния по дороге, ориентировочно. Внутри квартала дороги 21–24 м шириной, проезжают фуры.',li:[['Дубай','≈ 60 км'],['Порт Джебель-Али','≈ 90 км'],['Порт Аджман','≈ 65 км'],['Порт Хорфаккан','≈ 95 км']]}];
+ {h:'Power, water and gas to every plot',p:'Water and power supplied by Etihad WE. Substations sit inside each block, cables and pipes run along the roads.',li:[['Power','200 kVA, more for a fee'],['Water and firefighting','300 GPM pumps'],['Gas','connected to the location']]},
+ {h:'A 13 m warehouse with an office',p:'Warehouses with mezzanine offices and staff accommodation are permitted. Manufacturing and showrooms are allowed on some plots only - see «You can build» on the plot card. Construction can be ordered turnkey.',li:[['Warehouse height','13 m, +2 m for a fee'],['Plot coverage','about 70%'],['Turnkey build','see the returns above']]},
+ {h:'Close to highways and ports',p:'Approximate road distances. Internal roads are 21–24 m wide, trucks pass easily.',li:[['Dubai','≈ 60 km'],['Jebel Ali Port','≈ 90 km'],['Ajman Port','≈ 65 km'],['Khorfakkan Port','≈ 95 km']]}];
 let infI=0, infAuto=false, infT=null;
 function showInf(i,user){
   infI=i; if(user) infAuto=false;
