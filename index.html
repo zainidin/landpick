@@ -1063,7 +1063,7 @@ function offerMap(p){
   return s;
 }
 function printOffer(p){
-  const k=PRJ.key, ft=p.area*FT, t=p.sold?null:offerTerms(p,st.cart.length>=10), AED='AED';
+  const OFFER_CODE={qasimiya1:'K7.1',qasimiya2:'K7.2',qasimiya3:'K7.3'}, k=PRJ.key, ft=p.area*FT, t=p.sold?null:offerTerms(p,st.cart.length>=10), AED='AED';
   const d=new Date().toLocaleDateString(LG==='ar'?'ar-AE':LG==='en'?'en-GB':'ru-RU',{day:'2-digit',month:'long',year:'numeric'});
   const sk=LG_SRC[k]||'qasimiya', D=LG_DIST[sk], km=T3(' км',' km',' كم'), mn=T3(' мин',' min',' دقيقة');
   const dist=['shj_airport','dwc','khalid','jebelali','khorfakkan','downtown'].map(x=>{const n=LG_DST.find(r=>r[0]===x)[4], v=D[x]; return `<tr><td>${n}</td><td>${v[0]}${km}</td><td>${v[1]}${mn}</td></tr>`;}).join('');
@@ -1092,8 +1092,8 @@ function printOffer(p){
   <div class="row2"><div class="fill"><img src="ph_${k}.jpg" alt=""></div><div class="fill">${offerMap(p)}</div></div>
   <div class="po-leg"><span><i style="background:#1F5A3C"></i>${T3('Этот участок','This plot','هذه القطعة')}</span><span><i style="background:#F1CACA"></i>${T3('Продан','Sold','مباعة')}</span><span><i style="background:#DDEFE3;border:1px solid #B5D6C0"></i>${T3('Свободен','Available','متاحة')}</span></div>
   <div class="facts"><div><span class="k">${T3('Площадь','Area','المساحة')}</span>${p.area?`<b>${fa(ft)} ${T3('фут²','sq ft','قدم²')}</b><span class="s">${fa(p.area)} ${T3('м²','m²','م²')}</span>`:'<b>—</b>'}</div>
-  <div><span class="k">${T3('Цена по генплану','Master plan price','سعر المخطط العام')}</span><b>${p.price?fa(p.price)+' '+AED:'—'}</b></div>
-  <div><span class="k">${T3('Право собственности','Ownership','الملكية')}</span><b>Freehold</b><span class="s">${T3('для всех национальностей','All nationalities','لجميع الجنسيات')}</span></div>
+  ${SPEC[k]?'':`<div><span class="k">${T3('Цена по генплану','Master plan price','سعر المخطط العام')}</span><b>${p.price?fa(p.price)+' '+AED:'—'}</b></div>`}
+  <div${SPEC[k]?' style="grid-column:span 2;border-right:0"':''}><span class="k">${T3('Право собственности','Ownership','الملكية')}</span><b>Freehold</b><span class="s">${T3('для всех национальностей','All nationalities','لجميع الجنسيات')}</span></div>
   <div style="grid-column:span 3;border-right:0"><span class="k">${T3('Расположение','Location','الموقع')}</span><b>${(LOC[k]||[PRJ.name,''])[1]||LOC[k][0]}</b></div>
   <div style="grid-column:span 3;border-right:0"><span class="k">${T3('Назначение','Permitted use','الاستخدام')}</span><b>${uses}</b></div></div>
   ${cmp}${extra}
@@ -1102,7 +1102,7 @@ function printOffer(p){
   <div><h3>${T3('Расстояние от участка','Distance from the plot','المسافة من القطعة')}</h3><table>${dist}</table></div></div>
   <div class="foot">${T3('Предварительное предложение. Окончательные условия и документы подтверждаются при бронировании. Цены и наличие могут измениться без уведомления. Предложение действует ограниченное время. Все суммы в AED. Расстояния приблизительные, по дорогам.','Preliminary offer. Final terms and documents are confirmed on reservation. Prices and availability may change without notice. Valid for a limited period. All amounts in AED. Distances are approximate, by road.','عرض أولي. تُؤكَّد الشروط النهائية والمستندات عند الحجز. قد تتغير الأسعار والتوفر دون إشعار. العرض ساري لفترة محدودة. جميع المبالغ بالدرهم الإماراتي. المسافات تقريبية بالطرق.')}</div>`;
   const im=$('printOffer').querySelector('img');
-  (im&&im.decode?im.decode():Promise.resolve()).catch(()=>{}).then(()=>setTimeout(()=>window.print(),150));
+  (im&&im.decode?im.decode():Promise.resolve()).catch(()=>{}).then(()=>setTimeout(()=>{ const t0=document.title; document.title='Plot '+p.id+' - '+(OFFER_CODE[k]||PRJ.name); addEventListener('afterprint',()=>{document.title=t0},{once:true}); window.print(); },150));
 }
 
 /* карта логистики: расстояния и время по дороге (OSRM, 13.10.2026) от выбранной локации */
