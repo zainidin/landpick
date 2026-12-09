@@ -883,7 +883,6 @@ html[dir=rtl] .chg-loc::before{content:"→"}
   <div class="sf-bot"><span>© 2026 UAE Land. All rights reserved.</span><span>Prices and terms are indicative and do not constitute a public offer. 1 USD = 3.6725 AED</span></div>
 </div></footer>
 
-<div class="fv" id="fv"><button class="fv-x" id="fvX" aria-label="Close video">×</button><video id="fvV" src="team.mp4" poster="team.jpg" muted autoplay loop playsinline preload="metadata"></video><span class="fv-l">Watch with sound</span></div>
 <div class="thx" id="thx" hidden><div class="thx-box" role="dialog" aria-modal="true" aria-labelledby="thxT">
   <button class="thx-x" id="thxX" aria-label="Close">×</button>
   <div class="thx-ok">✓</div>
@@ -1332,8 +1331,6 @@ function drawChart(e){
   const prof=e.income*N-e.invest;
   $('chartNote').innerHTML=`Rent pays back the investment in about <b>year ${py}</b>. Over ${N} years it brings in ${short(e.income*N)}, of which <b>${short(prof)} is net profit</b>.`;
 }
-(function(){const fv=$('fv'),v=$('fvV'); try{if(sessionStorage.getItem('fvx'))fv.hidden=true}catch(e){}
-  fv.addEventListener('click',e=>{ if(e.target.id==='fvX'){ e.stopPropagation(); fv.hidden=true; v.pause(); try{sessionStorage.setItem('fvx',1)}catch(_){} return;} if(!fv.classList.contains('big')){ fv.classList.add('big'); v.muted=false; v.currentTime=0; v.controls=true; v.play(); }});})();
 $('thxX').onclick=()=>$('thx').hidden=true; $('thx').addEventListener('click',e=>{if(e.target.id==='thx')$('thx').hidden=true});
 $('lead-f').addEventListener('submit',e=>{e.preventDefault(); const f=e.currentTarget; f.querySelector('.ok')?.remove(); const d=document.createElement('div'); d.className='ok';
   fetch('https://al-qasimiya-3.netlify.app/',{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
@@ -1397,7 +1394,7 @@ new MutationObserver(()=>enhance()).observe(document.body,{childList:true,subtre
 /* старт */
 const hm=location.hash.match(/^#([a-z0-9]+)-(\d+)$/);
 renderProjects(); loadProject(hm&&PROJECTS.find(x=>x.key===hm[1])?hm[1]:'qasimiya1'); if(hm&&BY[hm[2]]){pick(hm[2]); requestAnimationFrame(()=>centerOn(BY[hm[2]],false));}
-showInf(0); enhance(); $('chgLoc').onclick=()=>go('#projects'); {const on=new Set(), io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?on.add(e.target):on.delete(e.target)); $('fv').classList.toggle('away',on.size>0)},{threshold:.15}); io.observe($('lead')); io.observe($('hero')); io.observe(document.querySelector('.plan-grid'));} $('calcX').onclick=()=>{document.body.classList.remove('show-calc'); go('#plan');};
+showInf(0); enhance(); $('chgLoc').onclick=()=>go('#projects'); {const on=new Set(), io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?on.add(e.target):on.delete(e.target))},{threshold:.15}); io.observe($('lead')); io.observe($('hero')); io.observe(document.querySelector('.plan-grid'));} $('calcX').onclick=()=>{document.body.classList.remove('show-calc'); go('#plan');};
 $('prjSel').addEventListener('change',e=>loadProject(e.target.value));
 window.addEventListener('resize',()=>setZoom(st.zoom));
 
