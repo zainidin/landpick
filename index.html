@@ -1063,7 +1063,7 @@ function offerMap(p){
   return s;
 }
 function printOffer(p){
-  const OFFER_CODE={qasimiya1:'K7.1',qasimiya2:'K7.2',qasimiya3:'K7.3'}, k=PRJ.key, ft=p.area*FT, t=p.sold?null:offerTerms(p,st.cart.length>=10), AED='AED';
+  const OFFER_CODE={qasimiya1:'Qasimiya 1',qasimiya2:'Qasimiya 2',qasimiya3:'Qasimiya 3',sajaaline:'Sajaa Line',sajaamodel:'Sajaa Model',sajaar4:'Sajaa R4',arqoub:'Arqoub',basatin:'Basatin',bataeh:'Bataeh'}, k=PRJ.key, ft=p.area*FT, t=p.sold?null:offerTerms(p,st.cart.length>=10), AED='AED';
   const d=new Date().toLocaleDateString(LG==='ar'?'ar-AE':LG==='en'?'en-GB':'ru-RU',{day:'2-digit',month:'long',year:'numeric'});
   const sk=LG_SRC[k]||'qasimiya', D=LG_DIST[sk], km=T3(' км',' km',' كم'), mn=T3(' мин',' min',' دقيقة');
   const dist=['shj_airport','dwc','khalid','jebelali','khorfakkan','downtown'].map(x=>{const n=LG_DST.find(r=>r[0]===x)[4], v=D[x]; return `<tr><td>${n}</td><td>${v[0]}${km}</td><td>${v[1]}${mn}</td></tr>`;}).join('');
